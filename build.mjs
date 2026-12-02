@@ -1561,7 +1561,267 @@ function fmtDate(lang, iso) {
   return lang === 'en' ? `${mes} ${parseInt(d, 10)}, ${y}` : `${parseInt(d, 10)} de ${mes} de ${y}`;
 }
 
-const ARTICLES = [
+const ALL_ARTICLES = [
+  {
+    slug: 'divisores-oticos-rede-ftth',
+    cat: 'fibra',
+    date: '2026-12-09',
+    cover: 'divisores-oticos-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Divisores óticos numa rede FTTH: o que são e como escolher a arquitetura',
+        desc: 'O que faz um divisor ótico numa rede FTTH, quanto perde, as diferenças entre divisão centralizada e em cascata e o que pesar na escolha.',
+        excerpt: 'O componente que permite a uma só fibra servir dezenas de clientes, quanto custa em sinal e como se decide onde colocá-lo.',
+        faq: [
+          { q:'O que é um divisor ótico?', a:'É um componente passivo que reparte o sinal de uma fibra por várias saídas, por exemplo 1 para 8, 1 para 16 ou 1 para 32. Não precisa de energia e é a peça que permite a uma rede PON servir vários clientes a partir de uma única fibra na central.' },
+          { q:'Quanto perde um divisor ótico?', a:'Depende da razão de divisão. Como valores de referência, um divisor 1:2 perde cerca de 3,5 dB, um 1:8 cerca de 10,5 dB, um 1:16 cerca de 13,5 dB e um 1:32 cerca de 17 dB. É normalmente o elemento que mais consome do orçamento de perdas.' },
+          { q:'Divisão centralizada ou em cascata?', a:'A centralizada concentra a divisão num só ponto, o que facilita a gestão e a localização de avarias, mas exige mais fibra até cada cliente. A cascata reparte a divisão por dois ou mais níveis, poupa fibra e cabos, mas espalha pontos de intervenção pela rede. A escolha depende da densidade de clientes e da infraestrutura existente.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>O divisor ótico reparte o sinal de uma fibra por várias saídas, sem energia: é o coração de uma rede PON.</li>
+<li>É também o componente que mais perde: cerca de 17 dB num divisor 1:32.</li>
+<li>Pode concentrar-se num só ponto (centralizado) ou repartir-se por níveis (cascata). Cada opção muda a quantidade de fibra, a gestão e a manutenção.</li>
+<li>A decisão toma-se em projeto, com o orçamento de perdas e o terreno à frente.</li>
+</ul></div>
+
+<p class="lead">Numa rede FTTH, uma única fibra que sai da central chega a dezenas de casas. Quem faz essa multiplicação é o divisor ótico: um componente passivo, sem alimentação elétrica, que reparte a luz que recebe por várias saídas. É simples por fora e decisivo por dentro, porque condiciona quanto sinal sobra, quanta fibra é preciso instalar e onde vão estar os pontos de intervenção durante a vida da rede.</p>
+
+<h2 id="o-que-e">O que é e como funciona</h2>
+<p>Um divisor ótico recebe a luz numa entrada e distribui-a por várias saídas, em razões como 1:2, 1:4, 1:8, 1:16, 1:32 ou 1:64. Por ser passivo, não precisa de energia nem de manutenção eletrónica, o que o torna adequado para caixas no exterior. Os mais usados em FTTH são os de tecnologia PLC, que repartem o sinal de forma uniforme por todas as saídas.</p>
+
+<h2 id="perdas">Quanto perde: o peso no orçamento de perdas</h2>
+<p>Dividir a luz tem um custo: cada saída recebe só uma parte. Como valores de referência:</p>
+<ul>
+<li><strong>1:2</strong> — cerca de 3,5 dB</li>
+<li><strong>1:8</strong> — cerca de 10,5 dB</li>
+<li><strong>1:16</strong> — cerca de 13,5 dB</li>
+<li><strong>1:32</strong> — cerca de 17 dB</li>
+</ul>
+<p>É, de longe, o elemento que mais consome do <a href="survey-projeto-redes-ftth.html">orçamento de perdas</a> de uma ligação. Por isso o resto da rede tem de ser construído com rigor: cada <a href="fusao-fibra-otica.html">fusão</a> e cada conector somam ao que o divisor já gastou.</p>
+
+<blockquote>O divisor decide quanto sinal sobra. Tudo o resto da obra decide se essa margem chega ao cliente.</blockquote>
+
+<h2 id="arquitetura">Centralizado ou em cascata</h2>
+<p><strong>Divisão centralizada.</strong> Toda a divisão acontece num único ponto, por exemplo um armário ou uma caixa principal com um divisor 1:32. A gestão é simples e as avarias localizam-se depressa, mas é preciso levar uma fibra dedicada desse ponto até cada cliente.</p>
+<p><strong>Divisão em cascata.</strong> A divisão é feita em dois ou mais níveis, por exemplo 1:4 num ponto e 1:8 mais à frente. Poupa fibra e cabos de maior capacidade e adapta-se bem a zonas dispersas, mas multiplica os pontos que é preciso documentar e manter.</p>
+<p>Não há uma resposta única. A escolha depende da densidade de clientes, das condutas e apoios disponíveis e da forma como o operador quer gerir a rede — tudo informação que se recolhe no survey e se fixa no projeto.</p>
+
+<h2 id="obra">O que conta na obra</h2>
+<ul>
+<li>Instalar o divisor na caixa e na posição previstas em projeto, com as saídas identificadas.</li>
+<li>Respeitar o raio de curvatura das fibras na arrumação dentro da caixa.</li>
+<li>Medir cada ligação depois da instalação e comparar com o orçamento de perdas.</li>
+<li>Documentar que saída serve que cliente, para que uma futura intervenção seja rápida.</li>
+</ul>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>O que é um divisor ótico?</h3>
+<p>É um componente passivo que reparte o sinal de uma fibra por várias saídas, por exemplo 1 para 8, 1 para 16 ou 1 para 32. Não precisa de energia e é a peça que permite a uma rede PON servir vários clientes a partir de uma única fibra na central.</p>
+<h3>Quanto perde um divisor ótico?</h3>
+<p>Depende da razão de divisão. Como valores de referência, um divisor 1:2 perde cerca de 3,5 dB, um 1:8 cerca de 10,5 dB, um 1:16 cerca de 13,5 dB e um 1:32 cerca de 17 dB. É normalmente o elemento que mais consome do orçamento de perdas.</p>
+<h3>Divisão centralizada ou em cascata?</h3>
+<p>A centralizada concentra a divisão num só ponto, o que facilita a gestão e a localização de avarias, mas exige mais fibra até cada cliente. A cascata reparte a divisão por dois ou mais níveis, poupa fibra e cabos, mas espalha pontos de intervenção pela rede. A escolha depende da densidade de clientes e da infraestrutura existente.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>O divisor ótico é pequeno, barato e passivo — e mesmo assim define boa parte do comportamento de uma rede FTTH. Escolher bem a arquitetura e instalá-lo com rigor é o que permite à rede servir mais clientes com margem.</p>
+<p>A Império Global constrói, expande e mantém redes de fibra ótica em Portugal e na Bélgica, com equipas próprias e medição documentada em cada entrega. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="rede-ftth-o-que-e.html">Rede FTTH: o que é, como funciona e como se constrói</a>.</p>
+`,
+      },
+    },
+  },
+  {
+    slug: 'orcamento-de-perdas-fibra-otica',
+    cat: 'fibra',
+    date: '2026-12-07',
+    cover: 'orcamento-perdas-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Orçamento de perdas em fibra ótica: como se calcula e porque decide a rede',
+        desc: 'O que é o orçamento de perdas de uma ligação de fibra ótica, como se calcula passo a passo, valores de referência e como se confirma em obra.',
+        excerpt: 'A conta que diz se uma ligação de fibra funciona: o que entra, como se calcula e porque se define antes da obra.',
+        faq: [
+          { q:'O que é o orçamento de perdas?', a:'É a diferença entre a potência que o emissor envia e a mínima que o recetor precisa para funcionar. Essa margem tem de chegar para todas as perdas da ligação: fibra, fusões, conectores e divisores ópticos, com uma reserva de segurança.' },
+          { q:'Como se calcula a perda de uma ligação?', a:'Soma-se a atenuação da fibra (comprimento vezes dB por quilómetro), a perda de cada fusão, de cada par de conectores e dos divisores, e acrescenta-se uma margem de segurança. O total tem de ficar abaixo do orçamento disponível.' },
+          { q:'Que margem de segurança se deve deixar?', a:'É comum reservar alguns decibéis para envelhecimento, reparações futuras e variações de temperatura. O valor exato é definido pelo operador ou no caderno de encargos do projeto.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>O orçamento de perdas é a margem de sinal entre o que o emissor envia e o que o recetor precisa.</li>
+<li>Calcula-se somando fibra, fusões, conectores e divisores, mais uma reserva de segurança.</li>
+<li>Define-se em projeto, antes da obra, e é o critério com que a rede é aceite.</li>
+<li>Em obra confirma-se com medidor de potência e com OTDR.</li>
+</ul></div>
+
+<p class="lead">Uma ligação de fibra ótica funciona ou não funciona por causa de uma conta. O emissor envia uma certa potência; o recetor precisa de um mínimo para ler o sinal. Tudo o que está pelo meio — quilómetros de fibra, fusões, conectores, divisores — consome parte dessa diferença. O orçamento de perdas é essa conta, feita antes de construir, e é com ela que a rede é aceite no fim.</p>
+
+<h2 id="o-que-entra">O que entra na conta</h2>
+<ul>
+<li><strong>Fibra:</strong> comprimento × atenuação. Em fibra monomodo, valores de referência de cerca de 0,35 dB/km a 1310 nm e 0,2 dB/km a 1550 nm.</li>
+<li><strong>Fusões:</strong> número de fusões × perda por fusão, tipicamente até 0,1 dB cada.</li>
+<li><strong>Conectores:</strong> número de pares × perda por par, tipicamente até 0,5 dB.</li>
+<li><strong>Divisores óticos:</strong> a parcela maior numa rede FTTH, por exemplo cerca de 17 dB num 1:32.</li>
+<li><strong>Margem de segurança:</strong> reserva para envelhecimento, reparações e temperatura.</li>
+</ul>
+
+<h2 id="exemplo">Um exemplo simples</h2>
+<p>Uma ligação de 5 km a 1310 nm, com 12 fusões, 4 pares de conectores e um divisor 1:32:</p>
+<ul>
+<li>Fibra: 5 × 0,35 = 1,75 dB</li>
+<li>Fusões: 12 × 0,1 = 1,2 dB</li>
+<li>Conectores: 4 × 0,5 = 2,0 dB</li>
+<li>Divisor 1:32: cerca de 17 dB</li>
+</ul>
+<p>Total: cerca de 22 dB, antes da margem de segurança. Este valor tem de caber no orçamento que o equipamento do operador oferece. Se não couber, muda-se o projeto — não a obra.</p>
+
+<blockquote>O orçamento de perdas define-se antes da obra. Se se define depois, a medição aprova tudo.</blockquote>
+
+<h2 id="obra">Como se confirma em obra</h2>
+<p>Depois de construída, cada ligação é medida. O medidor de potência com fonte ótica dá a perda total real, que tem de ficar dentro do orçamento. O <a href="otdr-como-ler-relatorio.html">OTDR</a> mostra onde está cada perda, evento a evento, e permite identificar uma <a href="fusao-fibra-otica.html">fusão</a> ou um conector fora do valor esperado.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>O que é o orçamento de perdas?</h3>
+<p>É a diferença entre a potência que o emissor envia e a mínima que o recetor precisa para funcionar. Essa margem tem de chegar para todas as perdas da ligação: fibra, fusões, conectores e divisores óticos, com uma reserva de segurança.</p>
+<h3>Como se calcula a perda de uma ligação?</h3>
+<p>Soma-se a atenuação da fibra (comprimento vezes dB por quilómetro), a perda de cada fusão, de cada par de conectores e dos divisores, e acrescenta-se uma margem de segurança. O total tem de ficar abaixo do orçamento disponível.</p>
+<h3>Que margem de segurança se deve deixar?</h3>
+<p>É comum reservar alguns decibéis para envelhecimento, reparações futuras e variações de temperatura. O valor exato é definido pelo operador ou no caderno de encargos do projeto.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>O orçamento de perdas é a régua com que uma rede de fibra é desenhada, construída e aceite. Respeitá-lo em cada fusão e em cada caixa é o que separa uma rede com folga de uma rede no limite.</p>
+<p>A Império Global constrói, certifica e mantém redes de fibra ótica em Portugal e na Bélgica, com medição documentada em cada entrega. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="survey-projeto-redes-ftth.html">Survey e projeto de redes FTTH: o que deve incluir</a>.</p>
+`,
+      },
+    },
+  },
+  {
+    slug: 'rede-aerea-ou-subterranea',
+    cat: 'projeto',
+    date: '2026-12-05',
+    cover: 'aerea-subterranea-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Rede de fibra aérea ou subterrânea: como decidir o traçado',
+        desc: 'Vantagens e limitações das redes de fibra ótica aéreas e subterrâneas, os critérios que pesam na decisão e porque se decide troço a troço.',
+        excerpt: 'Custo, prazo, exposição e manutenção: os critérios que decidem se um troço de fibra vai em apoios ou em conduta.',
+        faq: [
+          { q:'Qual é mais barata, a rede aérea ou a subterrânea?', a:'Em regra, a rede aérea tem menor investimento inicial e instala-se mais depressa, sobretudo quando há apoios com capacidade. A subterrânea custa mais a construir, mas fica mais protegida. A comparação justa inclui o custo de manutenção ao longo dos anos.' },
+          { q:'A rede aérea avaria mais?', a:'Está mais exposta a vento, vegetação, veículos e obras de terceiros, por isso tende a ter mais incidentes. Em contrapartida, as avarias costumam ser mais fáceis de localizar e de reparar do que numa conduta enterrada.' },
+          { q:'Pode uma rede misturar troços aéreos e subterrâneos?', a:'Sim, e é o mais comum. A decisão faz-se troço a troço, conforme a infraestrutura existente, o licenciamento e a exposição de cada zona.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>A rede aérea instala-se depressa e com menor investimento inicial, mas fica exposta.</li>
+<li>A subterrânea custa mais a construir, pede licenciamento, e fica protegida.</li>
+<li>A decisão não é para a rede inteira: toma-se troço a troço.</li>
+<li>O que já existe no terreno — condutas e apoios — muda a conta toda, e só o survey o revela.</li>
+</ul></div>
+
+<p class="lead">Uma das primeiras decisões de qualquer projeto de fibra ótica é por onde passa o cabo: em apoios, no ar, ou em conduta, debaixo do chão. A resposta certa raramente é a mesma para toda a rede. Depende do custo de cada quilómetro, do prazo, do que já existe no terreno e de quem vai manter a rede nos anos seguintes.</p>
+
+<h2 id="aerea">Rede aérea</h2>
+<p>O cabo é instalado em apoios — postes próprios ou partilhados. Instala-se depressa, exige menos obra civil e tem um investimento inicial mais baixo, sobretudo quando existem apoios com capacidade disponível. Em troca, fica exposto ao vento, à vegetação, a veículos e a obras de terceiros. As avarias são mais frequentes, mas costumam ser fáceis de localizar e de reparar.</p>
+
+<h2 id="subterranea">Rede subterrânea</h2>
+<p>O cabo segue em conduta enterrada, aproveitando condutas existentes ou abrindo vala. Custa mais a construir e exige licenciamento para ocupar a via pública. Em troca, fica protegido: as avarias são raras. Quando acontecem, chegar ao cabo pode demorar mais, o que torna a documentação da obra ainda mais importante.</p>
+
+<blockquote>A melhor rede não é aérea nem subterrânea. É a que foi decidida com o terreno à frente e a manutenção dos próximos anos em mente.</blockquote>
+
+<h2 id="criterios">Os critérios que pesam</h2>
+<ol>
+<li><strong>Custo por quilómetro</strong>, hoje e ao longo da vida da rede, incluindo manutenção.</li>
+<li><strong>Prazo</strong> que o projeto suporta, incluindo o tempo de licenciamento.</li>
+<li><strong>Exposição</strong> de cada troço: zonas arborizadas, tráfego pesado, obras previstas.</li>
+<li><strong>Infraestrutura existente:</strong> uma conduta com espaço livre ou um apoio com capacidade podem inverter a decisão.</li>
+<li><strong>Quem mantém a rede</strong> e com que capacidade de resposta.</li>
+</ol>
+<p>Os pontos 3 e 4 só se conhecem no local. É por isso que a decisão de traçado nasce no <a href="survey-projeto-redes-ftth.html">survey</a>, não no gabinete.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>Qual é mais barata, a rede aérea ou a subterrânea?</h3>
+<p>Em regra, a rede aérea tem menor investimento inicial e instala-se mais depressa, sobretudo quando há apoios com capacidade. A subterrânea custa mais a construir, mas fica mais protegida. A comparação justa inclui o custo de manutenção ao longo dos anos.</p>
+<h3>A rede aérea avaria mais?</h3>
+<p>Está mais exposta a vento, vegetação, veículos e obras de terceiros, por isso tende a ter mais incidentes. Em contrapartida, as avarias costumam ser mais fáceis de localizar e de reparar do que numa conduta enterrada.</p>
+<h3>Pode uma rede misturar troços aéreos e subterrâneos?</h3>
+<p>Sim, e é o mais comum. A decisão faz-se troço a troço, conforme a infraestrutura existente, o licenciamento e a exposição de cada zona.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>Aéreo ou subterrâneo não é uma escolha de princípio — é uma decisão técnica e económica, troço a troço. Tomada com dados do terreno, poupa custo na construção e avarias durante anos.</p>
+<p>A Império Global constrói redes de telecomunicações aéreas e subterrâneas em Portugal e na Bélgica, com equipas próprias. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="manutencao-preventiva-fibra-otica.html">Manutenção preventiva em redes de fibra ótica: quando compensa</a>.</p>
+`,
+      },
+    },
+  },
+  {
+    slug: 'caixa-de-juncao-fibra-otica',
+    cat: 'fibra',
+    date: '2026-12-03',
+    cover: 'caixa-juncao-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Caixa de junção de fibra ótica: o que é e como se monta bem',
+        desc: 'O que é uma caixa de junção de fibra ótica, para que serve, como se organiza por dentro e os erros de montagem que mais causam avarias.',
+        excerpt: 'Onde as fibras se unem e se protegem: o que é uma caixa de junção e o que separa uma montagem limpa de uma avaria futura.',
+        faq: [
+          { q:'Para que serve uma caixa de junção?', a:'Protege as fusões entre cabos de fibra ótica contra água, pó e esforços mecânicos, e organiza as fibras em bandejas para que possam ser identificadas e intervencionadas no futuro.' },
+          { q:'Onde se instalam as caixas de junção?', a:'Em câmaras de visita, em apoios de redes aéreas, em fachadas ou no interior de edifícios — onde um cabo termina, deriva ou é emendado.' },
+          { q:'Qual é o erro mais comum na montagem?', a:'Arrumar as fibras com curvaturas demasiado apertadas nas bandejas. A fusão pode estar perfeita e a ligação perder sinal por curvatura, sobretudo a 1550 nm.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>A caixa de junção protege as fusões e organiza as fibras onde um cabo é emendado ou derivado.</li>
+<li>Por dentro, as fibras ficam arrumadas em bandejas, identificadas pelo código de cores.</li>
+<li>Os erros que mais causam avarias: má vedação, curvaturas apertadas e falta de identificação.</li>
+<li>Uma caixa bem montada e documentada poupa horas em qualquer intervenção futura.</li>
+</ul></div>
+
+<p class="lead">Num troço de fibra ótica, as fusões não ficam soltas: ficam dentro de uma caixa de junção. É ali que os cabos se emendam, que as derivações saem para outros ramais e que, anos depois, uma equipa de manutenção vai abrir para resolver uma avaria. Uma caixa bem montada é invisível. Uma mal montada é uma avaria com data marcada.</p>
+
+<h2 id="o-que-e">O que é e para que serve</h2>
+<p>A caixa de junção é um invólucro estanque que protege as fusões contra água, pó e esforços mecânicos. Instala-se em câmaras de visita, em apoios de redes aéreas, em fachadas ou dentro de edifícios — onde um cabo termina, é emendado ou deriva para outro ramal.</p>
+
+<h2 id="por-dentro">Como se organiza por dentro</h2>
+<ul>
+<li><strong>Entrada dos cabos</strong> com vedação e fixação do elemento de tração, para que o esforço não chegue às fibras.</li>
+<li><strong>Bandejas de fusão</strong>, onde cada fusão fica protegida e as fibras arrumadas com o raio de curvatura correto.</li>
+<li><strong>Identificação</strong> de cada fibra pelo código de cores e registo do que liga a quê.</li>
+<li><strong>Reserva de fibra</strong> suficiente para refazer uma fusão sem ter de cortar o cabo.</li>
+</ul>
+
+<blockquote>Uma fusão perfeita mal arrumada na bandeja volta a perder sinal.</blockquote>
+
+<h2 id="erros">Os erros que mais causam avarias</h2>
+<ul>
+<li><strong>Vedação mal feita:</strong> a humidade entra e, com o tempo, degrada as fibras e as fusões.</li>
+<li><strong>Curvaturas apertadas:</strong> a fibra perde sinal por curvatura, mais a 1550 nm do que a 1310 nm, mesmo com a <a href="fusao-fibra-otica.html">fusão</a> perfeita.</li>
+<li><strong>Cabo sem fixação:</strong> o esforço de tração passa para as fibras e acaba por partir alguma.</li>
+<li><strong>Falta de identificação:</strong> numa avaria, a equipa perde tempo a descobrir que fibra é qual.</li>
+</ul>
+<p>Todos estes erros aparecem na medição com <a href="otdr-como-ler-relatorio.html">OTDR</a>: uma perda localizada exatamente na distância da caixa. É por isso que cada caixa se mede e documenta antes de a obra ser entregue.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>Para que serve uma caixa de junção?</h3>
+<p>Protege as fusões entre cabos de fibra ótica contra água, pó e esforços mecânicos, e organiza as fibras em bandejas para que possam ser identificadas e intervencionadas no futuro.</p>
+<h3>Onde se instalam as caixas de junção?</h3>
+<p>Em câmaras de visita, em apoios de redes aéreas, em fachadas ou no interior de edifícios — onde um cabo termina, deriva ou é emendado.</p>
+<h3>Qual é o erro mais comum na montagem?</h3>
+<p>Arrumar as fibras com curvaturas demasiado apertadas nas bandejas. A fusão pode estar perfeita e a ligação perder sinal por curvatura, sobretudo a 1550 nm.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>A caixa de junção é onde a qualidade de uma rede de fibra se vê de perto: vedação, arrumação, identificação e medição. Feito com método, é trabalho que dura décadas.</p>
+<p>A Império Global constrói e mantém redes de fibra ótica em Portugal e na Bélgica, com equipas próprias e medição documentada em cada entrega. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="fusao-fibra-otica.html">Fusão de fibra ótica: como se faz, quanto deve perder e como se verifica</a>.</p>
+`,
+      },
+    },
+  },
   {
     slug: 'rede-ftth-o-que-e',
     cat: 'fibra',
@@ -1988,6 +2248,9 @@ const ARTICLES = [
     },
   },
 ];
+// Artigos com data futura ficam agendados: só entram no site a partir do dia indicado (hora de Lisboa).
+const TODAY = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Lisbon' });
+const ARTICLES = ALL_ARTICLES.filter(a => a.date <= TODAY);
 
 /* =====================================================================
    GERAÇÃO
@@ -1995,6 +2258,7 @@ const ARTICLES = [
 let count = 0;
 for (const lang of LANGS) {
   const S = STRINGS[lang];
+
   for (const page of PAGES) {
     const up = upForPage(lang, page);
     const html = head(lang, page, S, up) + header(lang, page, S, up) + BODY[page](lang, S, up) + footer(lang, S, up) + '\n';
