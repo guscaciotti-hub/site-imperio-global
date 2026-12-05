@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-04T03:55:00-03:00",
-  "lastDay": "2026-12-04",
+  "updatedAt": "2026-12-05T03:55:00-03:00",
+  "lastDay": "2026-12-05",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,22 +17,30 @@
     "pages": [
      [
       "/recrutamento.html",
-      15
+      14
      ],
      [
       "/",
-      8
+      9
      ],
      [
       "/servicos.html",
       4
      ],
      [
+      "/fr/",
+      3
+     ],
+     [
+      "/fr/recrutamento.html",
+      3
+     ],
+     [
       "/areas.html",
       2
      ],
      [
-      "/fr/",
+      "/blog/otdr-como-ler-relatorio.html",
       2
      ],
      [
@@ -44,7 +52,19 @@
       1
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
+      "/en/areas.html",
+      1
+     ],
+     [
+      "/en/servicos.html",
+      1
+     ],
+     [
+      "/en/sobre.html",
+      1
+     ],
+     [
+      "/en/termos.html",
       1
      ],
      [
@@ -56,7 +76,7 @@
       1
      ],
      [
-      "/fr/recrutamento.html",
+      "/fr/servicos.html",
       1
      ],
      [
@@ -67,11 +87,11 @@
     "sources": [
      [
       "Direct",
-      13
+      17
      ],
      [
       "google.com",
-      7
+      9
      ],
      [
       "bing.com",
@@ -81,15 +101,31 @@
     "countries": [
      [
       "br",
-      3
+      4
      ],
      [
       "pt",
-      14
+      13
+     ],
+     [
+      "be",
+      1
+     ],
+     [
+      "de",
+      1
      ],
      [
       "fr",
       1
+     ],
+     [
+      "in",
+      1
+     ],
+     [
+      "us",
+      3
      ]
     ]
    },
@@ -101,7 +137,7 @@
      ],
      [
       "/",
-      24
+      25
      ],
      [
       "/contacto.html",
@@ -120,11 +156,23 @@
       4
      ],
      [
+      "/fr/",
+      3
+     ],
+     [
+      "/fr/recrutamento.html",
+      3
+     ],
+     [
       "/blog/",
       3
      ],
      [
-      "/fr/",
+      "/blog/otdr-como-ler-relatorio.html",
+      2
+     ],
+     [
+      "/en/servicos.html",
       2
      ],
      [
@@ -132,7 +180,15 @@
       1
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
+      "/en/areas.html",
+      1
+     ],
+     [
+      "/en/sobre.html",
+      1
+     ],
+     [
+      "/en/termos.html",
       1
      ],
      [
@@ -144,7 +200,7 @@
       1
      ],
      [
-      "/fr/recrutamento.html",
+      "/fr/servicos.html",
       1
      ],
      [
@@ -162,16 +218,12 @@
      [
       "/en/contacto.html",
       1
-     ],
-     [
-      "/en/servicos.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      57
+      62
      ],
      [
       "imperioglobal.eu",
@@ -179,7 +231,7 @@
      ],
      [
       "google.com",
-      16
+      18
      ],
      [
       "bing.com",
@@ -201,11 +253,11 @@
      ],
      [
       "br",
-      7
+      8
      ],
      [
       "in",
-      1
+      2
      ],
      [
       "mz",
@@ -220,8 +272,20 @@
       55
      ],
      [
+      "be",
+      1
+     ],
+     [
+      "de",
+      1
+     ],
+     [
       "fr",
       1
+     ],
+     [
+      "us",
+      3
      ]
     ]
    },
@@ -233,7 +297,7 @@
      ],
      [
       "/",
-      26
+      27
      ],
      [
       "/contacto.html",
@@ -252,11 +316,23 @@
       5
      ],
      [
+      "/fr/",
+      3
+     ],
+     [
+      "/fr/recrutamento.html",
+      3
+     ],
+     [
       "/blog/",
       3
      ],
      [
-      "/fr/",
+      "/blog/otdr-como-ler-relatorio.html",
+      2
+     ],
+     [
+      "/en/servicos.html",
       2
      ],
      [
@@ -264,7 +340,15 @@
       1
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
+      "/en/areas.html",
+      1
+     ],
+     [
+      "/en/sobre.html",
+      1
+     ],
+     [
+      "/en/termos.html",
       1
      ],
      [
@@ -276,7 +360,7 @@
       1
      ],
      [
-      "/fr/recrutamento.html",
+      "/fr/servicos.html",
       1
      ],
      [
@@ -294,16 +378,12 @@
      [
       "/en/contacto.html",
       1
-     ],
-     [
-      "/en/servicos.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      58
+      63
      ],
      [
       "imperioglobal.eu",
@@ -311,7 +391,7 @@
      ],
      [
       "google.com",
-      17
+      19
      ],
      [
       "bing.com",
@@ -333,11 +413,11 @@
      ],
      [
       "br",
-      8
+      9
      ],
      [
       "in",
-      1
+      2
      ],
      [
       "mz",
@@ -352,8 +432,20 @@
       56
      ],
      [
+      "be",
+      1
+     ],
+     [
+      "de",
+      1
+     ],
+     [
       "fr",
       1
+     ],
+     [
+      "us",
+      3
      ]
     ]
    }
@@ -1258,9 +1350,9 @@
   },
   {
    "d": "2026-12-03",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 3.0,
    "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
@@ -1284,6 +1376,22 @@
    "shares": 0.0,
    "posts": null,
    "pageViews": 0.0,
+   "siteVisits": 7.0,
+   "siteVisitors": 7.0,
+   "sitePageViews": 10.0
+  },
+  {
+   "d": "2026-12-05",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
    "siteVisits": null,
    "siteVisitors": null,
    "sitePageViews": null
@@ -1294,7 +1402,7 @@
    "d": "2026-12-03",
    "text": "Uma rede de fibra ótica é tão fiável quanto as suas caixas de junção.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7534232825550495744",
-   "impressions": 2,
+   "impressions": 3,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1412,6 +1520,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-05",
+   "title": "Rede de fibra aérea ou subterrânea: como decidir o traçado",
+   "url": "https://www.imperioglobal.eu/blog/rede-aerea-ou-subterranea.html"
+  },
   {
    "d": "2026-12-03",
    "title": "Caixa de junção de fibra ótica: o que é e como se monta bem",
