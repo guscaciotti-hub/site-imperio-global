@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-05T03:55:00-03:00",
-  "lastDay": "2026-12-05",
+  "updatedAt": "2026-12-07T03:55:00-03:00",
+  "lastDay": "2026-12-07",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,15 +17,15 @@
     "pages": [
      [
       "/recrutamento.html",
-      14
+      7
      ],
      [
       "/",
-      9
+      5
      ],
      [
-      "/servicos.html",
-      4
+      "/blog/otdr-como-ler-relatorio.html",
+      3
      ],
      [
       "/fr/",
@@ -37,15 +37,7 @@
      ],
      [
       "/areas.html",
-      2
-     ],
-     [
-      "/blog/otdr-como-ler-relatorio.html",
-      2
-     ],
-     [
-      "/sobre.html",
-      2
+      1
      ],
      [
       "/blog/fusao-fibra-otica.html",
@@ -80,18 +72,22 @@
       1
      ],
      [
-      "/blog/rede-ftth-o-que-e.html",
+      "/servicos.html",
+      1
+     ],
+     [
+      "/sobre.html",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      17
+      9
      ],
      [
       "google.com",
-      9
+      8
      ],
      [
       "bing.com",
@@ -100,16 +96,12 @@
     ],
     "countries": [
      [
-      "br",
-      4
-     ],
-     [
-      "pt",
-      13
-     ],
-     [
       "be",
       1
+     ],
+     [
+      "br",
+      4
      ],
      [
       "de",
@@ -124,6 +116,10 @@
       1
      ],
      [
+      "pt",
+      7
+     ],
+     [
       "us",
       3
      ]
@@ -133,11 +129,11 @@
     "pages": [
      [
       "/recrutamento.html",
-      64
+      63
      ],
      [
       "/",
-      25
+      24
      ],
      [
       "/contacto.html",
@@ -149,11 +145,15 @@
      ],
      [
       "/areas.html",
-      6
+      5
      ],
      [
       "/sobre.html",
       4
+     ],
+     [
+      "/blog/otdr-como-ler-relatorio.html",
+      3
      ],
      [
       "/fr/",
@@ -166,10 +166,6 @@
      [
       "/blog/",
       3
-     ],
-     [
-      "/blog/otdr-como-ler-relatorio.html",
-      2
      ],
      [
       "/en/servicos.html",
@@ -223,7 +219,7 @@
     "sources": [
      [
       "Direct",
-      62
+      60
      ],
      [
       "imperioglobal.eu",
@@ -269,7 +265,7 @@
      ],
      [
       "pt",
-      55
+      54
      ],
      [
       "be",
@@ -293,7 +289,7 @@
     "pages": [
      [
       "/recrutamento.html",
-      64
+      65
      ],
      [
       "/",
@@ -316,6 +312,10 @@
       5
      ],
      [
+      "/blog/otdr-como-ler-relatorio.html",
+      3
+     ],
+     [
       "/fr/",
       3
      ],
@@ -326,10 +326,6 @@
      [
       "/blog/",
       3
-     ],
-     [
-      "/blog/otdr-como-ler-relatorio.html",
-      2
      ],
      [
       "/en/servicos.html",
@@ -386,12 +382,12 @@
       63
      ],
      [
-      "imperioglobal.eu",
+      "google.com",
       20
      ],
      [
-      "google.com",
-      19
+      "imperioglobal.eu",
+      20
      ],
      [
       "bing.com",
@@ -413,7 +409,7 @@
      ],
      [
       "br",
-      9
+      10
      ],
      [
       "in",
@@ -429,7 +425,7 @@
      ],
      [
       "pt",
-      56
+      57
      ],
      [
       "be",
@@ -1366,8 +1362,8 @@
   },
   {
    "d": "2026-12-04",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": 0.0,
    "reactions": 0.0,
@@ -1382,6 +1378,38 @@
   },
   {
    "d": "2026-12-05",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 1.0,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": 1.0,
+   "pageViews": 0.0,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-06",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": null,
+   "comments": null,
+   "clicks": null,
+   "shares": null,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-07",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1398,6 +1426,16 @@
   }
  ],
  "posts": [
+  {
+   "d": "2026-12-05",
+   "text": "Rede aérea ou subterrânea? A resposta certa depende do terreno — não do hábito.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7534957500186427392",
+   "impressions": 2,
+   "reactions": null,
+   "comments": null,
+   "shares": null,
+   "clicks": null
+  },
   {
    "d": "2026-12-03",
    "text": "Uma rede de fibra ótica é tão fiável quanto as suas caixas de junção.",
@@ -1520,6 +1558,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-07",
+   "title": "Orçamento de perdas em fibra ótica: como se calcula e porque decide a rede",
+   "url": "https://www.imperioglobal.eu/blog/orcamento-de-perdas-fibra-otica.html"
+  },
   {
    "d": "2026-12-05",
    "title": "Rede de fibra aérea ou subterrânea: como decidir o traçado",
