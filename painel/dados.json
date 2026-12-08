@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-07T03:55:00-03:00",
-  "lastDay": "2026-12-07",
+  "updatedAt": "2026-12-08T03:55:00-03:00",
+  "lastDay": "2026-12-08",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,16 +16,12 @@
    "7": {
     "pages": [
      [
-      "/recrutamento.html",
-      7
-     ],
-     [
       "/",
-      5
+      4
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
-      3
+      "/recrutamento.html",
+      4
      ],
      [
       "/fr/",
@@ -37,11 +33,11 @@
      ],
      [
       "/areas.html",
-      1
+      2
      ],
      [
-      "/blog/fusao-fibra-otica.html",
-      1
+      "/blog/otdr-como-ler-relatorio.html",
+      2
      ],
      [
       "/en/areas.html",
@@ -83,15 +79,11 @@
     "sources": [
      [
       "Direct",
-      9
-     ],
-     [
-      "google.com",
       8
      ],
      [
-      "bing.com",
-      1
+      "google.com",
+      7
      ]
     ],
     "countries": [
@@ -101,7 +93,7 @@
      ],
      [
       "br",
-      4
+      2
      ],
      [
       "de",
@@ -117,7 +109,7 @@
      ],
      [
       "pt",
-      7
+      6
      ],
      [
       "us",
@@ -129,23 +121,23 @@
     "pages": [
      [
       "/recrutamento.html",
-      63
+      64
      ],
      [
       "/",
-      24
+      23
      ],
      [
       "/contacto.html",
       10
      ],
      [
-      "/servicos.html",
+      "/areas.html",
       7
      ],
      [
-      "/areas.html",
-      5
+      "/servicos.html",
+      7
      ],
      [
       "/sobre.html",
@@ -200,10 +192,6 @@
       1
      ],
      [
-      "/blog/manutencao-corretiva-fibra-otica.html",
-      1
-     ],
-     [
       "/blog/rede-ftth-o-que-e.html",
       1
      ],
@@ -219,7 +207,7 @@
     "sources": [
      [
       "Direct",
-      60
+      59
      ],
      [
       "imperioglobal.eu",
@@ -227,7 +215,7 @@
      ],
      [
       "google.com",
-      18
+      17
      ],
      [
       "bing.com",
@@ -249,7 +237,7 @@
      ],
      [
       "br",
-      8
+      7
      ],
      [
       "in",
@@ -260,12 +248,8 @@
       1
      ],
      [
-      "nl",
-      1
-     ],
-     [
       "pt",
-      54
+      55
      ],
      [
       "be",
@@ -289,23 +273,23 @@
     "pages": [
      [
       "/recrutamento.html",
-      65
+      66
      ],
      [
       "/",
-      27
+      29
      ],
      [
       "/contacto.html",
       10
      ],
      [
-      "/servicos.html",
-      8
+      "/areas.html",
+      9
      ],
      [
-      "/areas.html",
-      7
+      "/servicos.html",
+      8
      ],
      [
       "/sobre.html",
@@ -379,11 +363,11 @@
     "sources": [
      [
       "Direct",
-      63
+      64
      ],
      [
       "google.com",
-      20
+      21
      ],
      [
       "imperioglobal.eu",
@@ -425,7 +409,7 @@
      ],
      [
       "pt",
-      57
+      59
      ],
      [
       "be",
@@ -1394,9 +1378,9 @@
   },
   {
    "d": "2026-12-06",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 1.0,
    "interactions": null,
    "reactions": null,
    "comments": null,
@@ -1418,6 +1402,22 @@
    "comments": 0.0,
    "clicks": 0.0,
    "shares": 0.0,
+   "posts": 1.0,
+   "pageViews": 0.0,
+   "siteVisits": 2.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 5.0
+  },
+  {
+   "d": "2026-12-08",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
    "posts": null,
    "pageViews": 0.0,
    "siteVisits": null,
@@ -1426,6 +1426,16 @@
   }
  ],
  "posts": [
+  {
+   "d": "2026-12-07",
+   "text": "Uma ligação de fibra funciona ou não por causa de uma conta: o orçamento de perdas.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535682364853600256",
+   "impressions": 1,
+   "reactions": null,
+   "comments": null,
+   "shares": null,
+   "clicks": null
+  },
   {
    "d": "2026-12-05",
    "text": "Rede aérea ou subterrânea? A resposta certa depende do terreno — não do hábito.",
