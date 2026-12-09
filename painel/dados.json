@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-08T03:55:00-03:00",
-  "lastDay": "2026-12-08",
+  "updatedAt": "2026-12-09T03:55:00-03:00",
+  "lastDay": "2026-12-09",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,20 +16,12 @@
    "7": {
     "pages": [
      [
+      "/recrutamento.html",
+      5
+     ],
+     [
       "/",
       4
-     ],
-     [
-      "/recrutamento.html",
-      4
-     ],
-     [
-      "/fr/",
-      3
-     ],
-     [
-      "/fr/recrutamento.html",
-      3
      ],
      [
       "/areas.html",
@@ -37,6 +29,10 @@
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
+      2
+     ],
+     [
+      "/fr/recrutamento.html",
       2
      ],
      [
@@ -56,11 +52,7 @@
       1
      ],
      [
-      "/fr/areas.html",
-      1
-     ],
-     [
-      "/fr/contacto.html",
+      "/fr/",
       1
      ],
      [
@@ -70,20 +62,16 @@
      [
       "/servicos.html",
       1
-     ],
-     [
-      "/sobre.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      8
+      9
      ],
      [
       "google.com",
-      7
+      5
      ]
     ],
     "countries": [
@@ -97,10 +85,6 @@
      ],
      [
       "de",
-      1
-     ],
-     [
-      "fr",
       1
      ],
      [
@@ -121,26 +105,22 @@
     "pages": [
      [
       "/recrutamento.html",
-      64
+      61
      ],
      [
       "/",
-      23
+      17
      ],
      [
       "/contacto.html",
-      10
+      5
      ],
      [
       "/areas.html",
-      7
+      4
      ],
      [
       "/servicos.html",
-      7
-     ],
-     [
-      "/sobre.html",
       4
      ],
      [
@@ -156,12 +136,8 @@
       3
      ],
      [
-      "/blog/",
+      "/sobre.html",
       3
-     ],
-     [
-      "/en/servicos.html",
-      2
      ],
      [
       "/blog/fusao-fibra-otica.html",
@@ -169,6 +145,10 @@
      ],
      [
       "/en/areas.html",
+      1
+     ],
+     [
+      "/en/servicos.html",
       1
      ],
      [
@@ -194,54 +174,26 @@
      [
       "/blog/rede-ftth-o-que-e.html",
       1
-     ],
-     [
-      "/en/",
-      1
-     ],
-     [
-      "/en/contacto.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      59
-     ],
-     [
-      "imperioglobal.eu",
-      20
+      57
      ],
      [
       "google.com",
-      17
+      16
      ],
      [
       "bing.com",
-      3
-     ],
-     [
-      "codesandbox.io",
-      1
-     ],
-     [
-      "duckduckgo.com",
       1
      ]
     ],
     "countries": [
      [
-      "ao",
-      1
-     ],
-     [
       "br",
-      7
-     ],
-     [
-      "in",
-      2
+      6
      ],
      [
       "mz",
@@ -249,7 +201,7 @@
      ],
      [
       "pt",
-      55
+      51
      ],
      [
       "be",
@@ -264,6 +216,10 @@
       1
      ],
      [
+      "in",
+      1
+     ],
+     [
       "us",
       3
      ]
@@ -273,7 +229,7 @@
     "pages": [
      [
       "/recrutamento.html",
-      66
+      67
      ],
      [
       "/",
@@ -363,7 +319,7 @@
     "sources": [
      [
       "Direct",
-      64
+      65
      ],
      [
       "google.com",
@@ -409,7 +365,7 @@
      ],
      [
       "pt",
-      59
+      60
      ],
      [
       "be",
@@ -1394,9 +1350,9 @@
   },
   {
    "d": "2026-12-07",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 1.0,
    "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
@@ -1410,6 +1366,22 @@
   },
   {
    "d": "2026-12-08",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-09",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1568,6 +1540,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-09",
+   "title": "Divisores óticos numa rede FTTH: o que são e como escolher a arquitetura",
+   "url": "https://www.imperioglobal.eu/blog/divisores-oticos-rede-ftth.html"
+  },
   {
    "d": "2026-12-07",
    "title": "Orçamento de perdas em fibra ótica: como se calcula e porque decide a rede",
