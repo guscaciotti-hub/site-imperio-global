@@ -761,3 +761,16 @@ p{ margin:0 0 1rem }
 .vaga .vaga__req{ margin-top:.65rem; font-weight:600; font-size:.95rem; color:var(--azul-imperio) }
 .vagas__local{ margin:1.5rem 0 0; font-weight:600; color:var(--azul-imperio) }
 @media (max-width:720px){ .vagas{ grid-template-columns:1fr } }
+
+/* LinkedIn — botão "Seguir" (rodapé, artigos, recrutamento) */
+.btn-linkedin{ display:inline-flex; align-items:center; gap:.55rem; background:#0A66C2; color:#fff !important; font-weight:600; font-size:.95rem; padding:.7rem 1.2rem; border-radius:999px; text-decoration:none; transition:background .2s, transform .2s }
+.btn-linkedin:hover{ background:#004182; transform:translateY(-1px) }
+.btn-linkedin svg{ flex:0 0 auto }
+.footer-socials{ display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.5rem; margin-top:2rem }
+.footer-socials p{ margin:0; color:var(--prata-tecnica); font-size:.92rem }
+.li-follow{ margin-top:1.25rem; padding:1.25rem 1.5rem; border:1px solid #d6e2ee; border-radius:var(--raio); background:#f5f9fd; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.9rem 1.25rem; text-align:center }
+.li-follow p{ margin:0; color:var(--cinza-texto); font-size:.97rem }
+.li-follow--left{ justify-content:flex-start; text-align:left; margin-top:2rem; background:#fff }
+@media (max-width:560px){ .li-follow, .li-follow--left{ justify-content:center; text-align:center } .li-follow .btn-linkedin{ width:100%; justify-content:center } }
+.site-footer a.btn-linkedin{ display:inline-flex; padding:.7rem 1.2rem; color:#fff }
+.site-footer a.btn-linkedin:hover{ color:#fff }

@@ -855,6 +855,17 @@ ${links}
   <main id="conteudo">`;
 }
 
+
+// LinkedIn da empresa (página oficial) — botão "Seguir" em rodapé, artigos e recrutamento.
+const LINKEDIN_URL = 'https://www.linkedin.com/company/145285174/';
+const LI_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>';
+const LI_TXT = {
+  pt: { btn:'Seguir no LinkedIn', foot:'Acompanhe as nossas obras, vagas e artigos técnicos.', art:'Gostou deste artigo? Siga a Império Global no LinkedIn e receba os próximos.', rec:'Novas vagas são publicadas primeiro no LinkedIn. Siga a página para ser o primeiro a saber.' },
+  en: { btn:'Follow on LinkedIn', foot:'Follow our projects, job openings and technical articles.', art:'Enjoyed this article? Follow Império Global on LinkedIn for the next ones.', rec:'New openings are posted first on LinkedIn. Follow the page to be the first to know.' },
+  fr: { btn:'Suivre sur LinkedIn', foot:'Suivez nos chantiers, nos offres d’emploi et nos articles techniques.', art:'Cet article vous a plu ? Suivez Império Global sur LinkedIn pour les prochains.', rec:'Les nouvelles offres sont publiées d’abord sur LinkedIn. Suivez la page pour être le premier informé.' },
+};
+const liBtn = (lang, cls = '') => `<a class="btn-linkedin ${cls}" href="${LINKEDIN_URL}" target="_blank" rel="noopener" data-track="linkedin-follow">${LI_ICON}<span>${(LI_TXT[lang]||LI_TXT.pt).btn}</span></a>`;
+
 function footer(lang, S, up = upFor(lang)) {
   const B = up;
   return `
@@ -901,7 +912,10 @@ function footer(lang, S, up = upFor(lang)) {
         <img src="${up}assets/certifications/iso-45001.png" alt="ISO 45001" height="60">
       </div>
       -->
-      <!-- TODO: <div class="footer-socials"> LinkedIn, etc. — quando o cliente fornecer perfis. -->
+      <div class="footer-socials">
+        <p>${(LI_TXT[lang]||LI_TXT.pt).foot}</p>
+        ${liBtn(lang)}
+      </div>
       <div class="footer__bottom">
         <span>© <span data-year>2026</span> Império Global. ${S.footer.rights}</span>
         <span>Portugal · ${lang === 'fr' ? 'Belgique' : lang === 'en' ? 'Belgium' : 'Bélgica'}</span>
@@ -1183,6 +1197,10 @@ function bodyRecrutamento(lang, S, up = upFor(lang)) {
         <div class="vagas">${vagas}
         </div>
         <p class="vagas__local rv">${p.vagasLocal}</p>
+        <div class="li-follow li-follow--left rv">
+          <p>${(LI_TXT[lang]||LI_TXT.pt).rec}</p>
+          ${liBtn(lang)}
+        </div>
       </div>
       <script type="application/ld+json">${jobLd}</script>
     </section>
@@ -1543,6 +1561,10 @@ function bodyArticle(lang, art, S, up) {
           <div class="article-cta">
             <h2>${ui.ctaTitle}</h2>
             <a href="${relLinkUp(up, lang, 'contacto')}" class="btn btn--primario">${ui.ctaBtn}</a>
+          </div>
+          <div class="li-follow">
+            <p>${(LI_TXT[lang]||LI_TXT.pt).art}</p>
+            ${liBtn(lang)}
           </div>
         </div>
       </div>
