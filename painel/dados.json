@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-09T03:55:00-03:00",
-  "lastDay": "2026-12-09",
+  "updatedAt": "2026-12-10T03:55:00-03:00",
+  "lastDay": "2026-12-10",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,11 +17,11 @@
     "pages": [
      [
       "/recrutamento.html",
-      5
+      12
      ],
      [
       "/",
-      4
+      5
      ],
      [
       "/areas.html",
@@ -34,6 +34,10 @@
      [
       "/fr/recrutamento.html",
       2
+     ],
+     [
+      "/contacto.html",
+      1
      ],
      [
       "/en/areas.html",
@@ -58,20 +62,20 @@
      [
       "/fr/servicos.html",
       1
-     ],
-     [
-      "/servicos.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      9
+      15
      ],
      [
       "google.com",
       5
+     ],
+     [
+      "bing.com",
+      1
      ]
     ],
     "countries": [
@@ -93,7 +97,7 @@
      ],
      [
       "pt",
-      6
+      8
      ],
      [
       "us",
@@ -105,15 +109,11 @@
     "pages": [
      [
       "/recrutamento.html",
-      61
+      37
      ],
      [
       "/",
-      17
-     ],
-     [
-      "/contacto.html",
-      5
+      16
      ],
      [
       "/areas.html",
@@ -128,6 +128,10 @@
       3
      ],
      [
+      "/contacto.html",
+      3
+     ],
+     [
       "/fr/",
       3
      ],
@@ -137,7 +141,7 @@
      ],
      [
       "/sobre.html",
-      3
+      2
      ],
      [
       "/blog/fusao-fibra-otica.html",
@@ -179,15 +183,15 @@
     "sources": [
      [
       "Direct",
-      57
+      36
      ],
      [
       "google.com",
-      16
+      13
      ],
      [
       "bing.com",
-      1
+      2
      ]
     ],
     "countries": [
@@ -196,12 +200,8 @@
       6
      ],
      [
-      "mz",
-      1
-     ],
-     [
       "pt",
-      51
+      29
      ],
      [
       "be",
@@ -229,15 +229,15 @@
     "pages": [
      [
       "/recrutamento.html",
-      67
+      76
      ],
      [
       "/",
-      29
+      31
      ],
      [
       "/contacto.html",
-      10
+      11
      ],
      [
       "/areas.html",
@@ -319,11 +319,11 @@
     "sources": [
      [
       "Direct",
-      65
+      73
      ],
      [
       "google.com",
-      21
+      22
      ],
      [
       "imperioglobal.eu",
@@ -331,7 +331,7 @@
      ],
      [
       "bing.com",
-      3
+      4
      ],
      [
       "codesandbox.io",
@@ -365,7 +365,7 @@
      ],
      [
       "pt",
-      60
+      64
      ],
      [
       "be",
@@ -1366,8 +1366,8 @@
   },
   {
    "d": "2026-12-08",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": 0.0,
    "reactions": 0.0,
@@ -1390,6 +1390,22 @@
    "comments": 0.0,
    "clicks": 0.0,
    "shares": 0.0,
+   "posts": 1.0,
+   "pageViews": 0.0,
+   "siteVisits": 7.0,
+   "siteVisitors": 4.0,
+   "sitePageViews": 12.0
+  },
+  {
+   "d": "2026-12-10",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
    "posts": null,
    "pageViews": 0.0,
    "siteVisits": null,
@@ -1398,6 +1414,16 @@
   }
  ],
  "posts": [
+  {
+   "d": "2026-12-09",
+   "text": "Um único cabo de fibra pode servir dezenas de casas. Quem faz essa magia é o divisor ótico.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7536407068484861952",
+   "impressions": null,
+   "reactions": null,
+   "comments": null,
+   "shares": null,
+   "clicks": null
+  },
   {
    "d": "2026-12-07",
    "text": "Uma ligação de fibra funciona ou não por causa de uma conta: o orçamento de perdas.",
