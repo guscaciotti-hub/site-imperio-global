@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-10T03:55:00-03:00",
-  "lastDay": "2026-12-10",
+  "updatedAt": "2026-12-11T03:55:00-03:00",
+  "lastDay": "2026-12-11",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,26 +17,30 @@
     "pages": [
      [
       "/recrutamento.html",
-      12
+      14
      ],
      [
       "/",
-      5
+      10
+     ],
+     [
+      "/blog/otdr-como-ler-relatorio.html",
+      3
      ],
      [
       "/areas.html",
       2
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
-      2
-     ],
-     [
-      "/fr/recrutamento.html",
-      2
-     ],
-     [
       "/contacto.html",
+      2
+     ],
+     [
+      "/sobre.html",
+      2
+     ],
+     [
+      "/en/",
       1
      ],
      [
@@ -44,38 +48,22 @@
       1
      ],
      [
-      "/en/servicos.html",
-      1
-     ],
-     [
-      "/en/sobre.html",
-      1
-     ],
-     [
-      "/en/termos.html",
-      1
-     ],
-     [
-      "/fr/",
-      1
-     ],
-     [
-      "/fr/servicos.html",
+      "/servicos.html",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      15
+      11
      ],
      [
       "google.com",
-      5
+      9
      ],
      [
       "bing.com",
-      1
+      2
      ]
     ],
     "countries": [
@@ -85,23 +73,11 @@
      ],
      [
       "br",
-      2
-     ],
-     [
-      "de",
-      1
-     ],
-     [
-      "in",
-      1
+      3
      ],
      [
       "pt",
-      8
-     ],
-     [
-      "us",
-      3
+      12
      ]
     ]
    },
@@ -109,27 +85,27 @@
     "pages": [
      [
       "/recrutamento.html",
-      37
+      29
      ],
      [
       "/",
-      16
+      19
+     ],
+     [
+      "/blog/otdr-como-ler-relatorio.html",
+      5
+     ],
+     [
+      "/servicos.html",
+      5
      ],
      [
       "/areas.html",
       4
      ],
      [
-      "/servicos.html",
+      "/sobre.html",
       4
-     ],
-     [
-      "/blog/otdr-como-ler-relatorio.html",
-      3
-     ],
-     [
-      "/contacto.html",
-      3
      ],
      [
       "/fr/",
@@ -140,7 +116,11 @@
       3
      ],
      [
-      "/sobre.html",
+      "/contacto.html",
+      2
+     ],
+     [
+      "/en/areas.html",
       2
      ],
      [
@@ -148,7 +128,7 @@
       1
      ],
      [
-      "/en/areas.html",
+      "/en/",
       1
      ],
      [
@@ -183,29 +163,29 @@
     "sources": [
      [
       "Direct",
-      36
+      29
      ],
      [
       "google.com",
-      13
+      18
      ],
      [
       "bing.com",
-      2
+      3
      ]
     ],
     "countries": [
      [
       "br",
-      6
+      7
      ],
      [
       "pt",
-      29
+      26
      ],
      [
       "be",
-      1
+      2
      ],
      [
       "de",
@@ -229,15 +209,15 @@
     "pages": [
      [
       "/recrutamento.html",
-      76
+      78
      ],
      [
       "/",
-      31
+      37
      ],
      [
       "/contacto.html",
-      11
+      12
      ],
      [
       "/areas.html",
@@ -245,15 +225,15 @@
      ],
      [
       "/servicos.html",
-      8
+      9
      ],
      [
       "/sobre.html",
-      5
+      7
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
-      3
+      5
      ],
      [
       "/fr/",
@@ -268,15 +248,19 @@
       3
      ],
      [
+      "/en/",
+      2
+     ],
+     [
+      "/en/areas.html",
+      2
+     ],
+     [
       "/en/servicos.html",
       2
      ],
      [
       "/blog/fusao-fibra-otica.html",
-      1
-     ],
-     [
-      "/en/areas.html",
       1
      ],
      [
@@ -308,10 +292,6 @@
       1
      ],
      [
-      "/en/",
-      1
-     ],
-     [
       "/en/contacto.html",
       1
      ]
@@ -319,11 +299,11 @@
     "sources": [
      [
       "Direct",
-      73
+      74
      ],
      [
       "google.com",
-      22
+      28
      ],
      [
       "imperioglobal.eu",
@@ -331,7 +311,7 @@
      ],
      [
       "bing.com",
-      4
+      5
      ],
      [
       "codesandbox.io",
@@ -349,7 +329,7 @@
      ],
      [
       "br",
-      10
+      12
      ],
      [
       "in",
@@ -365,11 +345,11 @@
      ],
      [
       "pt",
-      64
+      68
      ],
      [
       "be",
-      1
+      2
      ],
      [
       "de",
@@ -1382,9 +1362,9 @@
   },
   {
    "d": "2026-12-09",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 1.0,
    "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
@@ -1408,6 +1388,22 @@
    "shares": 0.0,
    "posts": null,
    "pageViews": 0.0,
+   "siteVisits": 8.0,
+   "siteVisitors": 7.0,
+   "sitePageViews": 16.0
+  },
+  {
+   "d": "2026-12-11",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
    "siteVisits": null,
    "siteVisitors": null,
    "sitePageViews": null
@@ -1418,7 +1414,7 @@
    "d": "2026-12-09",
    "text": "Um único cabo de fibra pode servir dezenas de casas. Quem faz essa magia é o divisor ótico.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7536407068484861952",
-   "impressions": null,
+   "impressions": 1,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1498,7 +1494,7 @@
    "d": "2026-11-23",
    "text": "Uma fusão de fibra ótica bem feita perde menos de 0,1 dB. E o número que a máquina mostra não é o que conta.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7530608937570832384",
-   "impressions": 70,
+   "impressions": 69,
    "reactions": null,
    "comments": null,
    "shares": null,
