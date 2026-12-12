@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-11T03:55:00-03:00",
-  "lastDay": "2026-12-11",
+  "updatedAt": "2026-12-12T03:55:00-03:00",
+  "lastDay": "2026-12-12",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,18 +17,26 @@
     "pages": [
      [
       "/recrutamento.html",
-      14
+      17
      ],
      [
       "/",
-      10
-     ],
-     [
-      "/blog/otdr-como-ler-relatorio.html",
-      3
+      11
      ],
      [
       "/areas.html",
+      3
+     ],
+     [
+      "/servicos.html",
+      3
+     ],
+     [
+      "/sobre.html",
+      3
+     ],
+     [
+      "/blog/otdr-como-ler-relatorio.html",
       2
      ],
      [
@@ -36,8 +44,20 @@
       2
      ],
      [
-      "/sobre.html",
+      "/fr/servicos.html",
       2
+     ],
+     [
+      "/blog/",
+      1
+     ],
+     [
+      "/blog/rede-aerea-ou-subterranea.html",
+      1
+     ],
+     [
+      "/blog/survey-projeto-redes-ftth.html",
+      1
      ],
      [
       "/en/",
@@ -48,14 +68,14 @@
       1
      ],
      [
-      "/servicos.html",
+      "/fr/sobre.html",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      11
+      14
      ],
      [
       "google.com",
@@ -73,11 +93,11 @@
      ],
      [
       "br",
-      3
+      2
      ],
      [
       "pt",
-      12
+      14
      ]
     ]
    },
@@ -85,27 +105,27 @@
     "pages": [
      [
       "/recrutamento.html",
-      29
+      31
      ],
      [
       "/",
-      19
+      20
+     ],
+     [
+      "/servicos.html",
+      7
+     ],
+     [
+      "/areas.html",
+      5
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
       5
      ],
      [
-      "/servicos.html",
-      5
-     ],
-     [
-      "/areas.html",
-      4
-     ],
-     [
       "/sobre.html",
-      4
+      5
      ],
      [
       "/fr/",
@@ -113,6 +133,10 @@
      ],
      [
       "/fr/recrutamento.html",
+      3
+     ],
+     [
+      "/fr/servicos.html",
       3
      ],
      [
@@ -124,7 +148,19 @@
       2
      ],
      [
+      "/blog/",
+      1
+     ],
+     [
       "/blog/fusao-fibra-otica.html",
+      1
+     ],
+     [
+      "/blog/rede-aerea-ou-subterranea.html",
+      1
+     ],
+     [
+      "/blog/survey-projeto-redes-ftth.html",
       1
      ],
      [
@@ -152,7 +188,7 @@
       1
      ],
      [
-      "/fr/servicos.html",
+      "/fr/sobre.html",
       1
      ],
      [
@@ -163,11 +199,11 @@
     "sources": [
      [
       "Direct",
-      29
+      31
      ],
      [
       "google.com",
-      18
+      19
      ],
      [
       "bing.com",
@@ -181,7 +217,7 @@
      ],
      [
       "pt",
-      26
+      27
      ],
      [
       "be",
@@ -209,31 +245,35 @@
     "pages": [
      [
       "/recrutamento.html",
-      78
+      81
      ],
      [
       "/",
-      37
+      38
      ],
      [
       "/contacto.html",
       12
      ],
      [
-      "/areas.html",
-      9
+      "/servicos.html",
+      11
      ],
      [
-      "/servicos.html",
-      9
+      "/areas.html",
+      10
      ],
      [
       "/sobre.html",
-      7
+      8
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
       5
+     ],
+     [
+      "/blog/",
+      4
      ],
      [
       "/fr/",
@@ -244,7 +284,7 @@
       3
      ],
      [
-      "/blog/",
+      "/fr/servicos.html",
       3
      ],
      [
@@ -264,6 +304,14 @@
       1
      ],
      [
+      "/blog/rede-aerea-ou-subterranea.html",
+      1
+     ],
+     [
+      "/blog/survey-projeto-redes-ftth.html",
+      1
+     ],
+     [
       "/en/sobre.html",
       1
      ],
@@ -280,7 +328,7 @@
       1
      ],
      [
-      "/fr/servicos.html",
+      "/fr/sobre.html",
       1
      ],
      [
@@ -299,11 +347,11 @@
     "sources": [
      [
       "Direct",
-      74
+      77
      ],
      [
       "google.com",
-      28
+      29
      ],
      [
       "imperioglobal.eu",
@@ -345,7 +393,7 @@
      ],
      [
       "pt",
-      68
+      70
      ],
      [
       "be",
@@ -1378,8 +1426,8 @@
   },
   {
    "d": "2026-12-10",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": 0.0,
    "reactions": 0.0,
@@ -1394,6 +1442,22 @@
   },
   {
    "d": "2026-12-11",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 5.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 14.0
+  },
+  {
+   "d": "2026-12-12",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1494,7 +1558,7 @@
    "d": "2026-11-23",
    "text": "Uma fusão de fibra ótica bem feita perde menos de 0,1 dB. E o número que a máquina mostra não é o que conta.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7530608937570832384",
-   "impressions": 69,
+   "impressions": 70,
    "reactions": null,
    "comments": null,
    "shares": null,
