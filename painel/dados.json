@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-12T03:55:00-03:00",
-  "lastDay": "2026-12-12",
+  "updatedAt": "2026-12-13T03:55:00-03:00",
+  "lastDay": "2026-12-13",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -75,7 +75,7 @@
     "sources": [
      [
       "Direct",
-      14
+      15
      ],
      [
       "google.com",
@@ -105,7 +105,7 @@
     "pages": [
      [
       "/recrutamento.html",
-      31
+      29
      ],
      [
       "/",
@@ -190,20 +190,16 @@
      [
       "/fr/sobre.html",
       1
-     ],
-     [
-      "/blog/rede-ftth-o-que-e.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      31
+      29
      ],
      [
       "google.com",
-      19
+      18
      ],
      [
       "bing.com",
@@ -212,16 +208,16 @@
     ],
     "countries": [
      [
-      "br",
-      7
-     ],
-     [
       "pt",
       27
      ],
      [
       "be",
       2
+     ],
+     [
+      "br",
+      6
      ],
      [
       "de",
@@ -245,7 +241,7 @@
     "pages": [
      [
       "/recrutamento.html",
-      81
+      82
      ],
      [
       "/",
@@ -347,7 +343,7 @@
     "sources": [
      [
       "Direct",
-      77
+      78
      ],
      [
       "google.com",
@@ -393,7 +389,7 @@
      ],
      [
       "pt",
-      70
+      71
      ],
      [
       "be",
@@ -1442,9 +1438,9 @@
   },
   {
    "d": "2026-12-11",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 2.0,
    "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
@@ -1468,6 +1464,22 @@
    "shares": 0.0,
    "posts": null,
    "pageViews": 0.0,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-13",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
    "siteVisits": null,
    "siteVisitors": null,
    "sitePageViews": null
@@ -1478,7 +1490,7 @@
    "d": "2026-12-09",
    "text": "Um único cabo de fibra pode servir dezenas de casas. Quem faz essa magia é o divisor ótico.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7536407068484861952",
-   "impressions": 1,
+   "impressions": 2,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1488,7 +1500,7 @@
    "d": "2026-12-07",
    "text": "Uma ligação de fibra funciona ou não por causa de uma conta: o orçamento de perdas.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7535682364853600256",
-   "impressions": 1,
+   "impressions": 2,
    "reactions": null,
    "comments": null,
    "shares": null,
