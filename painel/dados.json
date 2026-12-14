@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-13T03:55:00-03:00",
-  "lastDay": "2026-12-13",
+  "updatedAt": "2026-12-14T03:55:00-03:00",
+  "lastDay": "2026-12-14",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -21,11 +21,7 @@
      ],
      [
       "/",
-      11
-     ],
-     [
-      "/areas.html",
-      3
+      9
      ],
      [
       "/servicos.html",
@@ -46,6 +42,10 @@
      [
       "/fr/servicos.html",
       2
+     ],
+     [
+      "/areas.html",
+      1
      ],
      [
       "/blog/",
@@ -79,7 +79,7 @@
      ],
      [
       "google.com",
-      9
+      8
      ],
      [
       "bing.com",
@@ -97,7 +97,7 @@
      ],
      [
       "pt",
-      14
+      13
      ]
     ]
    },
@@ -105,27 +105,27 @@
     "pages": [
      [
       "/recrutamento.html",
-      29
+      25
      ],
      [
       "/",
-      20
-     ],
-     [
-      "/servicos.html",
-      7
-     ],
-     [
-      "/areas.html",
-      5
+      16
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
       5
      ],
      [
+      "/areas.html",
+      4
+     ],
+     [
+      "/servicos.html",
+      4
+     ],
+     [
       "/sobre.html",
-      5
+      4
      ],
      [
       "/fr/",
@@ -195,11 +195,11 @@
     "sources": [
      [
       "Direct",
-      29
+      25
      ],
      [
       "google.com",
-      18
+      17
      ],
      [
       "bing.com",
@@ -207,10 +207,6 @@
      ]
     ],
     "countries": [
-     [
-      "pt",
-      27
-     ],
      [
       "be",
       2
@@ -232,6 +228,10 @@
       1
      ],
      [
+      "pt",
+      22
+     ],
+     [
       "us",
       3
      ]
@@ -241,7 +241,7 @@
     "pages": [
      [
       "/recrutamento.html",
-      82
+      83
      ],
      [
       "/",
@@ -343,7 +343,7 @@
     "sources": [
      [
       "Direct",
-      78
+      79
      ],
      [
       "google.com",
@@ -389,7 +389,7 @@
      ],
      [
       "pt",
-      71
+      72
      ],
      [
       "be",
@@ -1454,6 +1454,22 @@
   },
   {
    "d": "2026-12-12",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-13",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1469,7 +1485,7 @@
    "sitePageViews": 1.0
   },
   {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
