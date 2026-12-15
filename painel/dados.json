@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-14T03:55:00-03:00",
-  "lastDay": "2026-12-14",
+  "updatedAt": "2026-12-15T03:55:00-03:00",
+  "lastDay": "2026-12-15",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -21,7 +21,11 @@
      ],
      [
       "/",
-      9
+      12
+     ],
+     [
+      "/contacto.html",
+      3
      ],
      [
       "/servicos.html",
@@ -32,11 +36,15 @@
       3
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
+      "/areas.html",
       2
      ],
      [
-      "/contacto.html",
+      "/blog/",
+      2
+     ],
+     [
+      "/blog/otdr-como-ler-relatorio.html",
       2
      ],
      [
@@ -44,11 +52,7 @@
       2
      ],
      [
-      "/areas.html",
-      1
-     ],
-     [
-      "/blog/",
+      "/blog/manutencao-preventiva-fibra-otica.html",
       1
      ],
      [
@@ -75,11 +79,11 @@
     "sources": [
      [
       "Direct",
-      15
+      16
      ],
      [
       "google.com",
-      8
+      9
      ],
      [
       "bing.com",
@@ -97,7 +101,7 @@
      ],
      [
       "pt",
-      13
+      14
      ]
     ]
    },
@@ -105,18 +109,18 @@
     "pages": [
      [
       "/recrutamento.html",
-      25
+      22
      ],
      [
       "/",
       16
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
-      5
+      "/areas.html",
+      4
      ],
      [
-      "/areas.html",
+      "/blog/otdr-como-ler-relatorio.html",
       4
      ],
      [
@@ -126,6 +130,10 @@
      [
       "/sobre.html",
       4
+     ],
+     [
+      "/contacto.html",
+      3
      ],
      [
       "/fr/",
@@ -140,7 +148,7 @@
       3
      ],
      [
-      "/contacto.html",
+      "/blog/",
       2
      ],
      [
@@ -148,11 +156,7 @@
       2
      ],
      [
-      "/blog/",
-      1
-     ],
-     [
-      "/blog/fusao-fibra-otica.html",
+      "/blog/manutencao-preventiva-fibra-otica.html",
       1
      ],
      [
@@ -199,11 +203,11 @@
      ],
      [
       "google.com",
-      17
+      16
      ],
      [
       "bing.com",
-      3
+      2
      ]
     ],
     "countries": [
@@ -213,7 +217,7 @@
      ],
      [
       "br",
-      6
+      4
      ],
      [
       "de",
@@ -229,7 +233,7 @@
      ],
      [
       "pt",
-      22
+      21
      ],
      [
       "us",
@@ -241,35 +245,35 @@
     "pages": [
      [
       "/recrutamento.html",
-      83
+      84
      ],
      [
       "/",
-      38
+      41
      ],
      [
       "/contacto.html",
-      12
+      13
+     ],
+     [
+      "/areas.html",
+      11
      ],
      [
       "/servicos.html",
       11
      ],
      [
-      "/areas.html",
-      10
-     ],
-     [
       "/sobre.html",
       8
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
+      "/blog/",
       5
      ],
      [
-      "/blog/",
-      4
+      "/blog/otdr-como-ler-relatorio.html",
+      5
      ],
      [
       "/fr/",
@@ -297,6 +301,10 @@
      ],
      [
       "/blog/fusao-fibra-otica.html",
+      1
+     ],
+     [
+      "/blog/manutencao-preventiva-fibra-otica.html",
       1
      ],
      [
@@ -343,11 +351,11 @@
     "sources": [
      [
       "Direct",
-      79
+      81
      ],
      [
       "google.com",
-      29
+      30
      ],
      [
       "imperioglobal.eu",
@@ -389,7 +397,7 @@
      ],
      [
       "pt",
-      72
+      74
      ],
      [
       "be",
@@ -1470,8 +1478,8 @@
   },
   {
    "d": "2026-12-13",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": 0.0,
    "reactions": 0.0,
@@ -1486,6 +1494,22 @@
   },
   {
    "d": "2026-12-14",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 3.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 8.0
+  },
+  {
+   "d": "2026-12-15",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
