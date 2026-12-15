@@ -1585,6 +1585,275 @@ function fmtDate(lang, iso) {
 
 const ALL_ARTICLES = [
   {
+    slug: 'telas-finais-as-built-rede-fibra',
+    cat: 'projeto',
+    date: '2026-12-23',
+    cover: 'telas-finais-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Telas finais e as-built: a documentação que fecha uma obra de fibra',
+        desc: 'O que são as telas finais (as-built) de uma rede de fibra ótica, o que devem conter, porque o operador as exige e os erros que atrasam a aceitação.',
+        excerpt: 'A rede está construída, medida e a funcionar. A obra só fecha quando o papel diz exatamente o mesmo que o terreno.',
+        faq: [
+          { q:'O que são telas finais numa obra de telecomunicações?', a:'São os desenhos e registos da rede tal como foi efetivamente construída (as-built), e não como estava previsto no projeto. Mostram o traçado real, as caixas, os cabos, as fusões e as medições, e são a base para a aceitação da obra e para toda a manutenção futura.' },
+          { q:'Qual a diferença entre o projeto e as telas finais?', a:'O projeto descreve o que se pretende construir. As telas finais registam o que foi construído, incluindo os desvios que surgiram em obra: uma conduta obstruída que obrigou a mudar o traçado, uma caixa que mudou de posição ou um cabo com outra capacidade.' },
+          { q:'Porque é que o operador exige as telas finais?', a:'Porque é com elas que vai operar a rede durante anos. Sem registos fiéis, cada avaria ou ampliação começa com trabalho de descoberta no terreno, mais lento e mais caro. Por isso a entrega da documentação costuma ser condição para aceitar e faturar a obra.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>As telas finais (as-built) registam a rede tal como foi construída, não como estava no projeto.</li>
+<li>Incluem traçado real, caixas, cabos, mapas de fusões e relatórios de medição.</li>
+<li>São o que o operador usa para aceitar a obra e para manter a rede durante anos.</li>
+<li>Fazem-se durante a obra, não no fim: o que não se regista no dia perde-se.</li>
+</ul></div>
+
+<p class="lead">Uma rede de fibra pode estar construída, medida e a funcionar e, mesmo assim, a obra não estar fechada. Falta a parte que ninguém vê no terreno: a documentação. As telas finais — ou as-built — são o registo fiel do que foi construído, e é com elas que o operador aceita a obra e trabalha a rede durante as décadas seguintes.</p>
+
+<h2 id="o-que-sao">O que são as telas finais</h2>
+<p>O <a href="survey-projeto-redes-ftth.html">projeto</a> descreve o que se pretende construir. Em obra, a realidade obriga quase sempre a ajustes: uma conduta obstruída, um apoio sem capacidade, uma caixa que tem de mudar de posição. As telas finais registam a rede depois desses ajustes, exatamente como ficou. Se o projeto é a intenção, o as-built é o facto.</p>
+
+<h2 id="conteudo">O que devem conter</h2>
+<ul>
+<li><strong>Traçado real</strong> — por onde passa cada cabo, em conduta, em apoios ou em fachada, com as distâncias medidas.</li>
+<li><strong>Infraestrutura</strong> — câmaras, apoios, armários e <a href="caixa-de-juncao-fibra-otica.html">caixas de junção</a>, com localização e identificação.</li>
+<li><strong>Cabos</strong> — tipo, capacidade em fibras e comprimento de cada troço.</li>
+<li><strong>Mapa de fusões</strong> — que fibra liga a que fibra em cada caixa, incluindo os <a href="divisores-oticos-rede-ftth.html">divisores óticos</a> e as suas saídas.</li>
+<li><strong>Medições</strong> — relatórios de <a href="otdr-como-ler-relatorio.html">OTDR</a> e de medidor de potência, comparados com o <a href="orcamento-de-perdas-fibra-otica.html">orçamento de perdas</a>.</li>
+<li><strong>Fotografias</strong> — das caixas abertas e arrumadas, antes de fechar.</li>
+</ul>
+
+<blockquote>Uma avaria numa rede bem documentada resolve-se no escritório antes de chegar ao terreno. Numa rede sem registos, começa com uma caça ao tesouro.</blockquote>
+
+<h2 id="porque">Porque o operador as exige</h2>
+<p>É com as telas finais que o operador planeia ampliações, localiza avarias e responde a pedidos de novos clientes. Um registo errado — uma fibra trocada no mapa, uma caixa fora do sítio — transforma uma intervenção de uma hora num dia de trabalho. Por isso a entrega da documentação completa é, em regra, condição para a aceitação e para a faturação da obra.</p>
+
+<h2 id="erros">Os erros que mais atrasam a aceitação</h2>
+<ul>
+<li>Deixar a documentação para o fim da obra e reconstruí-la de memória.</li>
+<li>Entregar o projeto original como se fosse o as-built, sem os desvios.</li>
+<li>Mapas de fusões que não batem com as medições.</li>
+<li>Identificação das caixas e dos cabos no terreno diferente da que está nos desenhos.</li>
+<li>Medições sem data, sem identificação do troço ou sem os limiares de aceitação.</li>
+</ul>
+
+<h2 id="boas-praticas">Como fazer bem</h2>
+<p>A regra é simples: regista-se no dia em que se faz. As equipas de terreno anotam desvios, fotografam as caixas e guardam as medições à medida que avançam, e a equipa técnica consolida tudo num formato que o operador consiga carregar nos seus sistemas. No fim, as telas finais são uma revisão, não uma reconstrução.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>O que são telas finais numa obra de telecomunicações?</h3>
+<p>São os desenhos e registos da rede tal como foi efetivamente construída (as-built), e não como estava previsto no projeto. Mostram o traçado real, as caixas, os cabos, as fusões e as medições, e são a base para a aceitação da obra e para toda a manutenção futura.</p>
+<h3>Qual a diferença entre o projeto e as telas finais?</h3>
+<p>O projeto descreve o que se pretende construir. As telas finais registam o que foi construído, incluindo os desvios que surgiram em obra: uma conduta obstruída que obrigou a mudar o traçado, uma caixa que mudou de posição ou um cabo com outra capacidade.</p>
+<h3>Porque é que o operador exige as telas finais?</h3>
+<p>Porque é com elas que vai operar a rede durante anos. Sem registos fiéis, cada avaria ou ampliação começa com trabalho de descoberta no terreno, mais lento e mais caro. Por isso a entrega da documentação costuma ser condição para aceitar e faturar a obra.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>A qualidade de uma obra de fibra não se mede só no dia da entrega, mas em cada intervenção que vem depois. Telas finais fiéis são o que torna essas intervenções rápidas e baratas — e são, muitas vezes, o último passo antes de a obra ser aceite.</p>
+<p>A Império Global constrói, expande e mantém redes de fibra ótica em Portugal e na Bélgica, com medição e documentação em cada entrega. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="manutencao-corretiva-fibra-otica.html">Manutenção corretiva de redes de fibra ótica</a>.</p>
+`,
+      },
+    },
+  },
+  {
+    slug: 'tecnico-telecomunicacoes-o-que-faz',
+    cat: 'construcao',
+    date: '2026-12-21',
+    cover: 'tecnico-telecom-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Técnico de telecomunicações: o que faz e como começar na fibra ótica',
+        desc: 'O dia a dia de um técnico de telecomunicações em redes de fibra ótica e cobre, as funções numa obra e como começar, com ou sem experiência.',
+        excerpt: 'Fusões, medições, caixas e cabos: como é o trabalho numa equipa de redes de telecomunicações e como se entra na área.',
+        faq: [
+          { q:'É preciso experiência para trabalhar em telecomunicações?', a:'Não para todas as funções. Há funções de entrada, como auxiliar de telecomunicações, em que se aprende no terreno com uma equipa experiente. Funções como técnico de fusões ou de medição pedem experiência ou formação específica, que muitas vezes se ganha precisamente a partir dessas funções de entrada.' },
+          { q:'O que faz um técnico de fibra ótica?', a:'Instala e liga cabos de fibra, faz fusões, arruma as fibras nas caixas de junção, mede as ligações com OTDR e medidor de potência e regista o trabalho feito. Em manutenção, localiza e repara avarias na rede.' },
+          { q:'Como me candidato a uma vaga na Império Global?', a:'Através da página de recrutamento do site, onde estão as funções abertas e o formulário de candidatura, ou por email para rh@imperioglobal.eu.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>Uma rede de telecomunicações é construída por equipas com funções diferentes: construção civil, instalação de cabos, fusões, medição e documentação.</li>
+<li>Há funções de entrada, sem experiência, em que se aprende no terreno.</li>
+<li>Com o tempo, um auxiliar pode evoluir para técnico de fusões, de medição ou chefe de equipa.</li>
+<li>A Império Global tem vagas abertas em Portugal — <a href="../recrutamento.html">veja aqui</a>.</li>
+</ul></div>
+
+<p class="lead">Quando alguém liga a internet por fibra em casa, raramente pensa em quem levou essa fibra até lá. Por trás de cada ligação há equipas que abrem valas, instalam condutas, puxam cabos, fazem fusões e medem cada troço. É um trabalho técnico, feito ao ar livre, com resultados que se veem — e uma área com procura constante de pessoas.</p>
+
+<h2 id="funcoes">As funções numa obra de redes</h2>
+<ul>
+<li><strong>Auxiliar de construção civil</strong> — abertura de valas, instalação de condutas e câmaras, reposição de pavimentos.</li>
+<li><strong>Manobrador de máquinas</strong> — operação de retroescavadoras e outros equipamentos de obra.</li>
+<li><strong>Auxiliar de telecomunicações</strong> — apoio à instalação de cabos em conduta, em apoios e em fachada.</li>
+<li><strong>Técnico de telecomunicações</strong> — <a href="fusao-fibra-otica.html">fusões</a>, montagem de <a href="caixa-de-juncao-fibra-otica.html">caixas de junção</a>, ligações em fibra e cobre.</li>
+<li><strong>Técnico de medição</strong> — ensaios com <a href="otdr-como-ler-relatorio.html">OTDR</a> e medidor de potência, e registo dos resultados.</li>
+</ul>
+
+<h2 id="dia-a-dia">Como é o dia a dia</h2>
+<p>O dia começa com a equipa a saber onde vai trabalhar e o que tem de entregar: um troço de cabo, um conjunto de caixas, as ligações de uma rua. O trabalho é feito no exterior, em equipa, e com procedimentos de segurança claros — trabalho em altura, em câmaras e junto à via pública. No fim, o que foi feito é medido e registado, para que a rede possa ser aceite pelo operador.</p>
+
+<blockquote>Quem entra como auxiliar aprende o ofício ao lado de quem já o domina. É assim que se formam os técnicos de amanhã.</blockquote>
+
+<h2 id="competencias">O que conta para começar</h2>
+<ul>
+<li>Vontade de aprender e de trabalhar em equipa.</li>
+<li>Gosto por trabalho prático e ao ar livre.</li>
+<li>Rigor: numa fibra, um passo mal feito nota-se na medição.</li>
+<li>Para algumas funções, carta de condução (e, para manobradores, carta de pesados).</li>
+</ul>
+
+<h2 id="evolucao">Como se evolui</h2>
+<p>Muitos técnicos começaram como auxiliares. Com tempo de terreno e formação, passa-se para fusões, depois para medição e, para quem tem perfil, para chefe de equipa ou de obra. É uma área em que a experiência acumulada vale — e em que há trabalho em Portugal e noutros países da Europa.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>É preciso experiência para trabalhar em telecomunicações?</h3>
+<p>Não para todas as funções. Há funções de entrada, como auxiliar de telecomunicações, em que se aprende no terreno com uma equipa experiente. Funções como técnico de fusões ou de medição pedem experiência ou formação específica, que muitas vezes se ganha precisamente a partir dessas funções de entrada.</p>
+<h3>O que faz um técnico de fibra ótica?</h3>
+<p>Instala e liga cabos de fibra, faz fusões, arruma as fibras nas caixas de junção, mede as ligações com OTDR e medidor de potência e regista o trabalho feito. Em manutenção, localiza e repara avarias na rede.</p>
+<h3>Como me candidato a uma vaga na Império Global?</h3>
+<p>Através da <a href="../recrutamento.html">página de recrutamento</a> do site, onde estão as funções abertas e o formulário de candidatura, ou por email para <a href="mailto:rh@imperioglobal.eu">rh@imperioglobal.eu</a>.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>As redes de fibra não se constroem sozinhas. Precisam de pessoas com mãos, rigor e vontade de aprender — e oferecem, a quem entra, uma profissão com futuro.</p>
+<p>A Império Global está a recrutar técnicos de telecomunicações, auxiliares e manobradores em Portugal, com ou sem experiência. <a href="../recrutamento.html">Candidate-se aqui</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="rede-ftth-o-que-e.html">Rede FTTH: o que é, como funciona e como se constrói</a>.</p>
+`,
+      },
+    },
+  },
+  {
+    slug: 'ited-itur-o-que-sao',
+    cat: 'regulamentacao',
+    date: '2026-12-18',
+    cover: 'ited-itur-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'ITED e ITUR: o que são e porque contam numa obra de telecomunicações',
+        desc: 'O que são as regras ITED e ITUR em Portugal, a que obras se aplicam, quem intervém e porque condicionam a chegada da fibra a edifícios e urbanizações.',
+        excerpt: 'As regras que definem como se preparam edifícios e urbanizações para receber telecomunicações — e porque um operador as verifica antes de ligar a fibra.',
+        faq: [
+          { q:'O que significa ITED?', a:'ITED significa Infraestruturas de Telecomunicações em Edifícios. É o conjunto de regras técnicas que definem como um edifício deve ser preparado para receber serviços de telecomunicações: tubagens, caixas, armários e cablagem, incluindo fibra ótica.' },
+          { q:'O que significa ITUR?', a:'ITUR significa Infraestruturas de Telecomunicações em Loteamentos, Urbanizações e Conjuntos de Edifícios. Aplica-se ao espaço exterior — condutas, câmaras e cabos que ligam os edifícios de um loteamento ou urbanização às redes dos operadores.' },
+          { q:'Quem regula o ITED e o ITUR?', a:'A ANACOM, a autoridade nacional de comunicações, que publica os manuais técnicos e gere a habilitação de projetistas e instaladores. O regime legal de base é o Decreto-Lei n.º 123/2009, com as alterações posteriores.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>ITED: regras para as infraestruturas de telecomunicações dentro dos edifícios.</li>
+<li>ITUR: regras para loteamentos, urbanizações e conjuntos de edifícios, no espaço exterior.</li>
+<li>Ambas são reguladas pela ANACOM e exigem projeto e instalação por técnicos habilitados.</li>
+<li>Uma infraestrutura bem feita é o que permite ao operador levar a fibra até cada casa sem obras extra.</li>
+</ul></div>
+
+<p class="lead">Para a fibra chegar a uma casa, não basta o operador ter rede na rua. O edifício tem de ter por onde a fibra passar, e a urbanização tem de ter por onde ligar o edifício à rede. Em Portugal, as regras que definem essa preparação chamam-se ITED e ITUR — e quem constrói redes cruza-se com elas todos os dias.</p>
+
+<h2 id="ited">ITED: telecomunicações dentro do edifício</h2>
+<p>ITED significa Infraestruturas de Telecomunicações em Edifícios. Define como um edifício deve ser preparado para receber serviços de telecomunicações: as tubagens, as caixas, os armários de telecomunicações e a cablagem até cada fração, incluindo fibra ótica. Aplica-se a edifícios novos e a obras de alteração em edifícios existentes.</p>
+
+<h2 id="itur">ITUR: telecomunicações na urbanização</h2>
+<p>ITUR significa Infraestruturas de Telecomunicações em Loteamentos, Urbanizações e Conjuntos de Edifícios. Trata do espaço exterior: as condutas, as câmaras de visita e os cabos que ligam os edifícios entre si e às redes dos operadores. É a ponte entre a rede pública e a infraestrutura ITED de cada edifício.</p>
+
+<h2 id="quem">Quem intervém</h2>
+<ul>
+<li><strong>ANACOM</strong> — publica os manuais técnicos e gere a habilitação dos técnicos.</li>
+<li><strong>Projetista habilitado</strong> — elabora o projeto da infraestrutura.</li>
+<li><strong>Instalador habilitado</strong> — executa a instalação de acordo com o projeto e ensaia-a.</li>
+<li><strong>Dono de obra</strong> — garante que a infraestrutura é projetada e executada segundo as regras.</li>
+</ul>
+<p>O regime legal de base é o Decreto-Lei n.º 123/2009, com as alterações posteriores. Os detalhes técnicos — dimensões, materiais, ensaios — estão nos manuais ITED e ITUR publicados pela ANACOM.</p>
+
+<blockquote>Uma infraestrutura ITED bem feita é invisível para quem mora no edifício. Só se nota quando falta.</blockquote>
+
+<h2 id="na-obra">O que significa para uma obra de fibra</h2>
+<p>Quando a infraestrutura cumpre as regras, o operador chega à caixa do edifício e leva a fibra até cada fração sem partir paredes. Quando não cumpre — tubos obstruídos, caixas sem espaço, percursos interrompidos — cada ligação passa a exigir trabalho extra, mais tempo e, às vezes, autorização dos condóminos. Por isso, num <a href="survey-projeto-redes-ftth.html">survey</a> bem feito, o estado da infraestrutura dos edifícios é levantado antes de se fechar o projeto.</p>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>O que significa ITED?</h3>
+<p>ITED significa Infraestruturas de Telecomunicações em Edifícios. É o conjunto de regras técnicas que definem como um edifício deve ser preparado para receber serviços de telecomunicações: tubagens, caixas, armários e cablagem, incluindo fibra ótica.</p>
+<h3>O que significa ITUR?</h3>
+<p>ITUR significa Infraestruturas de Telecomunicações em Loteamentos, Urbanizações e Conjuntos de Edifícios. Aplica-se ao espaço exterior — condutas, câmaras e cabos que ligam os edifícios de um loteamento ou urbanização às redes dos operadores.</p>
+<h3>Quem regula o ITED e o ITUR?</h3>
+<p>A ANACOM, a autoridade nacional de comunicações, que publica os manuais técnicos e gere a habilitação de projetistas e instaladores. O regime legal de base é o Decreto-Lei n.º 123/2009, com as alterações posteriores.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>ITED e ITUR são o que liga a rede do operador à casa de cada cliente. Conhecê-las bem poupa tempo em obra, evita retrabalho e acelera a chegada da fibra a edifícios novos e existentes.</p>
+<p>A Império Global constrói e mantém infraestruturas de telecomunicações em Portugal e na Bélgica. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="rede-ftth-o-que-e.html">Rede FTTH: o que é, como funciona e como se constrói</a>.</p>
+`,
+      },
+    },
+  },
+  {
+    slug: 'tipos-cabo-fibra-otica',
+    cat: 'fibra',
+    date: '2026-12-16',
+    cover: 'tipos-cabo-cover.jpg', coverW: 1200, coverH: 630,
+    langs: {
+      pt: {
+        title: 'Tipos de cabo de fibra ótica: monomodo, multimodo e qual usar em cada troço',
+        desc: 'As diferenças entre fibra monomodo e multimodo, o que significam G.652.D e G.657.A e que tipo de cabo se usa em conduta, em apoios e dentro dos edifícios.',
+        excerpt: 'Monomodo ou multimodo, G.652.D ou G.657.A, conduta ou apoios: como se escolhe o cabo certo para cada parte de uma rede.',
+        faq: [
+          { q:'Qual a diferença entre fibra monomodo e multimodo?', a:'A fibra monomodo tem um núcleo muito fino, de cerca de 9 µm, e transporta a luz a grandes distâncias com pouca perda: é a usada nas redes de operadores e em FTTH. A multimodo tem um núcleo maior, de 50 ou 62,5 µm, e é usada em distâncias curtas, como dentro de centros de dados e edifícios.' },
+          { q:'O que é uma fibra G.657.A?', a:'É uma fibra monomodo resistente à curvatura, definida numa recomendação da ITU-T. Admite raios de curvatura mais apertados do que a G.652.D sem perder sinal, por isso é preferida em caixas, fachadas e no interior dos edifícios.' },
+          { q:'Que cabo se usa numa rede aérea?', a:'Usam-se cabos próprios para instalação em apoios, como cabos autossuportados, que aguentam a tração e as condições exteriores sem precisarem de um cabo de aço separado. A escolha exata depende do vão entre apoios e das cargas previstas em projeto.' },
+        ],
+        body: `
+<div class="tldr"><strong>Em 30 segundos</strong>
+<ul>
+<li>Redes de operador e FTTH usam fibra monomodo; a multimodo fica para distâncias curtas.</li>
+<li>G.652.D é a fibra monomodo padrão; a G.657.A aguenta curvas mais apertadas.</li>
+<li>O cabo escolhe-se pelo sítio onde vai: conduta, apoios, fachada ou interior.</li>
+<li>Um cabo errado não falha no primeiro dia — falha com o tempo.</li>
+</ul></div>
+
+<p class="lead">Um cabo de fibra ótica parece-se muito com outro por fora. Por dentro, e na forma como é construído, pode ser completamente diferente. Escolher o cabo certo para cada troço de uma rede é uma decisão de projeto que pesa nas perdas, na resistência e na manutenção durante décadas.</p>
+
+<h2 id="mono-multi">Monomodo ou multimodo</h2>
+<p><strong>Fibra monomodo.</strong> Tem um núcleo muito fino, de cerca de 9 µm, que deixa passar um único modo de luz. Perde pouco sinal e chega longe, por isso é a fibra das redes de operadores, das ligações entre centrais e de toda a rede <a href="rede-ftth-o-que-e.html">FTTH</a>.</p>
+<p><strong>Fibra multimodo.</strong> Tem um núcleo maior, de 50 ou 62,5 µm, e é usada em distâncias curtas, sobretudo dentro de centros de dados e redes de edifícios. Não é a escolha para levar fibra até casa dos clientes.</p>
+
+<h2 id="normas">G.652.D e G.657.A: o que significam</h2>
+<p>São designações de recomendações da ITU-T para fibras monomodo. A <strong>G.652.D</strong> é a fibra monomodo padrão, usada na maior parte dos cabos de rede. A <strong>G.657.A</strong> é compatível com ela, mas foi pensada para resistir a curvas mais apertadas sem perder sinal — por isso é preferida em <a href="caixa-de-juncao-fibra-otica.html">caixas</a>, fachadas e no interior dos edifícios, onde o espaço é curto.</p>
+
+<blockquote>Uma curva demasiado apertada não parte a fibra: rouba-lhe sinal. E esse sinal faz falta no orçamento de perdas.</blockquote>
+
+<h2 id="onde">Que cabo para cada troço</h2>
+<ul>
+<li><strong>Conduta subterrânea</strong> — cabos de tubo solto com proteção contra humidade; para microcondutas, microcabos instalados por sopro.</li>
+<li><strong>Apoios</strong> — cabos autossuportados, preparados para a tração e para o vão entre postes.</li>
+<li><strong>Fachada</strong> — cabos de menor diâmetro, resistentes à radiação UV e fáceis de fixar.</li>
+<li><strong>Ramal e interior</strong> — cabos de pequena capacidade com fibra G.657.A, para curvas apertadas e caminhos curtos.</li>
+</ul>
+<p>A escolha entre rede <a href="rede-aerea-ou-subterranea.html">aérea ou subterrânea</a> decide-se troço a troço — e com ela, o tipo de cabo.</p>
+
+<h2 id="obra">O que conta na obra</h2>
+<ul>
+<li>Respeitar a tração máxima e o raio mínimo de curvatura indicados pelo fabricante.</li>
+<li>Deixar reservas de cabo nas caixas, para futuras intervenções.</li>
+<li>Identificar cada cabo e o número de fibras, de acordo com o projeto.</li>
+<li>Medir depois de instalar, para confirmar que o cabo não sofreu durante a instalação.</li>
+</ul>
+
+<h2 id="faq">Perguntas frequentes</h2>
+<h3>Qual a diferença entre fibra monomodo e multimodo?</h3>
+<p>A fibra monomodo tem um núcleo muito fino, de cerca de 9 µm, e transporta a luz a grandes distâncias com pouca perda: é a usada nas redes de operadores e em FTTH. A multimodo tem um núcleo maior, de 50 ou 62,5 µm, e é usada em distâncias curtas, como dentro de centros de dados e edifícios.</p>
+<h3>O que é uma fibra G.657.A?</h3>
+<p>É uma fibra monomodo resistente à curvatura, definida numa recomendação da ITU-T. Admite raios de curvatura mais apertados do que a G.652.D sem perder sinal, por isso é preferida em caixas, fachadas e no interior dos edifícios.</p>
+<h3>Que cabo se usa numa rede aérea?</h3>
+<p>Usam-se cabos próprios para instalação em apoios, como cabos autossuportados, que aguentam a tração e as condições exteriores sem precisarem de um cabo de aço separado. A escolha exata depende do vão entre apoios e das cargas previstas em projeto.</p>
+
+<h2 id="conclusao">Conclusão</h2>
+<p>O cabo certo no sítio certo é o que mantém uma rede de fibra com margem durante décadas. Escolhe-se em projeto, instala-se com cuidado e confirma-se com medição.</p>
+<p>A Império Global constrói, expande e mantém redes de fibra ótica em Portugal e na Bélgica. <a href="../contacto.html">Fale connosco</a>.</p>
+<p><strong>Leitura relacionada:</strong> <a href="orcamento-de-perdas-fibra-otica.html">Orçamento de perdas numa ligação de fibra ótica</a>.</p>
+`,
+      },
+    },
+  },
+  {
     slug: 'divisores-oticos-rede-ftth',
     cat: 'fibra',
     date: '2026-12-09',
