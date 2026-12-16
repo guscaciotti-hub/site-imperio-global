@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-15T03:55:00-03:00",
-  "lastDay": "2026-12-15",
+  "updatedAt": "2026-12-16T03:55:00-03:00",
+  "lastDay": "2026-12-16",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,16 +16,12 @@
    "7": {
     "pages": [
      [
-      "/recrutamento.html",
-      17
-     ],
-     [
       "/",
-      12
+      10
      ],
      [
-      "/contacto.html",
-      3
+      "/recrutamento.html",
+      8
      ],
      [
       "/servicos.html",
@@ -45,6 +41,10 @@
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
+      2
+     ],
+     [
+      "/contacto.html",
       2
      ],
      [
@@ -79,15 +79,15 @@
     "sources": [
      [
       "Direct",
-      16
+      8
      ],
      [
       "google.com",
-      9
+      8
      ],
      [
       "bing.com",
-      2
+      1
      ]
     ],
     "countries": [
@@ -101,7 +101,7 @@
      ],
      [
       "pt",
-      14
+      10
      ]
     ]
    },
@@ -128,23 +128,15 @@
       4
      ],
      [
-      "/sobre.html",
-      4
-     ],
-     [
       "/contacto.html",
       3
      ],
      [
-      "/fr/",
-      3
-     ],
-     [
-      "/fr/recrutamento.html",
-      3
-     ],
-     [
       "/fr/servicos.html",
+      3
+     ],
+     [
+      "/sobre.html",
       3
      ],
      [
@@ -153,6 +145,10 @@
      ],
      [
       "/en/areas.html",
+      2
+     ],
+     [
+      "/fr/recrutamento.html",
       2
      ],
      [
@@ -184,11 +180,7 @@
       1
      ],
      [
-      "/fr/areas.html",
-      1
-     ],
-     [
-      "/fr/contacto.html",
+      "/fr/",
       1
      ],
      [
@@ -203,7 +195,7 @@
      ],
      [
       "google.com",
-      16
+      14
      ],
      [
       "bing.com",
@@ -224,16 +216,12 @@
       1
      ],
      [
-      "fr",
-      1
-     ],
-     [
       "in",
       1
      ],
      [
       "pt",
-      21
+      20
      ],
      [
       "us",
@@ -1510,6 +1498,22 @@
   },
   {
    "d": "2026-12-15",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 0.0,
+   "siteVisitors": 0.0,
+   "sitePageViews": 0.0
+  },
+  {
+   "d": "2026-12-16",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1678,6 +1682,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-16",
+   "title": "Tipos de cabo de fibra ótica: monomodo, multimodo e qual usar em cada troço",
+   "url": "https://www.imperioglobal.eu/blog/tipos-cabo-fibra-otica.html"
+  },
   {
    "d": "2026-12-09",
    "title": "Divisores óticos numa rede FTTH: o que são e como escolher a arquitetura",
