@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-16T03:55:00-03:00",
-  "lastDay": "2026-12-16",
+  "updatedAt": "2026-12-17T03:55:00-03:00",
+  "lastDay": "2026-12-17",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,20 +16,12 @@
    "7": {
     "pages": [
      [
-      "/",
-      10
-     ],
-     [
       "/recrutamento.html",
-      8
+      6
      ],
      [
-      "/servicos.html",
-      3
-     ],
-     [
-      "/sobre.html",
-      3
+      "/",
+      5
      ],
      [
       "/areas.html",
@@ -40,15 +32,11 @@
       2
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
-      2
-     ],
-     [
-      "/contacto.html",
-      2
-     ],
-     [
       "/fr/servicos.html",
+      2
+     ],
+     [
+      "/servicos.html",
       2
      ],
      [
@@ -64,44 +52,32 @@
       1
      ],
      [
-      "/en/",
-      1
-     ],
-     [
-      "/en/areas.html",
+      "/contacto.html",
       1
      ],
      [
       "/fr/sobre.html",
+      1
+     ],
+     [
+      "/sobre.html",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      8
+      7
      ],
      [
       "google.com",
-      8
-     ],
-     [
-      "bing.com",
-      1
+      3
      ]
     ],
     "countries": [
      [
-      "be",
-      1
-     ],
-     [
-      "br",
-      2
-     ],
-     [
       "pt",
-      10
+      7
      ]
     ]
    },
@@ -109,7 +85,7 @@
     "pages": [
      [
       "/recrutamento.html",
-      22
+      20
      ],
      [
       "/",
@@ -124,15 +100,15 @@
       4
      ],
      [
-      "/servicos.html",
-      4
-     ],
-     [
       "/contacto.html",
       3
      ],
      [
       "/fr/servicos.html",
+      3
+     ],
+     [
+      "/servicos.html",
       3
      ],
      [
@@ -191,7 +167,7 @@
     "sources": [
      [
       "Direct",
-      25
+      23
      ],
      [
       "google.com",
@@ -221,7 +197,7 @@
      ],
      [
       "pt",
-      20
+      19
      ],
      [
       "us",
@@ -237,7 +213,7 @@
      ],
      [
       "/",
-      41
+      42
      ],
      [
       "/contacto.html",
@@ -343,7 +319,7 @@
      ],
      [
       "google.com",
-      30
+      31
      ],
      [
       "imperioglobal.eu",
@@ -385,7 +361,7 @@
      ],
      [
       "pt",
-      74
+      75
      ],
      [
       "be",
@@ -1523,6 +1499,22 @@
    "clicks": 0.0,
    "shares": 0.0,
    "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-17",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": 0.0,
    "pageViews": 0.0,
    "siteVisits": null,
    "siteVisitors": null,
