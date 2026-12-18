@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-17T03:55:00-03:00",
-  "lastDay": "2026-12-17",
+  "updatedAt": "2026-12-18T03:55:00-03:00",
+  "lastDay": "2026-12-18",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,68 +16,44 @@
    "7": {
     "pages": [
      [
-      "/recrutamento.html",
-      6
-     ],
-     [
       "/",
       5
      ],
      [
+      "/recrutamento.html",
+      3
+     ],
+     [
       "/areas.html",
-      2
+      1
      ],
      [
       "/blog/",
-      2
-     ],
-     [
-      "/fr/servicos.html",
-      2
-     ],
-     [
-      "/servicos.html",
-      2
+      1
      ],
      [
       "/blog/manutencao-preventiva-fibra-otica.html",
       1
      ],
      [
-      "/blog/rede-aerea-ou-subterranea.html",
-      1
-     ],
-     [
-      "/blog/survey-projeto-redes-ftth.html",
-      1
-     ],
-     [
       "/contacto.html",
-      1
-     ],
-     [
-      "/fr/sobre.html",
-      1
-     ],
-     [
-      "/sobre.html",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      7
+      5
      ],
      [
       "google.com",
-      3
+      2
      ]
     ],
     "countries": [
      [
       "pt",
-      7
+      6
      ]
     ]
    },
@@ -97,14 +73,10 @@
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
-      4
-     ],
-     [
-      "/contacto.html",
       3
      ],
      [
-      "/fr/servicos.html",
+      "/contacto.html",
       3
      ],
      [
@@ -120,11 +92,7 @@
       2
      ],
      [
-      "/en/areas.html",
-      2
-     ],
-     [
-      "/fr/recrutamento.html",
+      "/fr/servicos.html",
       2
      ],
      [
@@ -144,19 +112,7 @@
       1
      ],
      [
-      "/en/servicos.html",
-      1
-     ],
-     [
-      "/en/sobre.html",
-      1
-     ],
-     [
-      "/en/termos.html",
-      1
-     ],
-     [
-      "/fr/",
+      "/en/areas.html",
       1
      ],
      [
@@ -167,11 +123,11 @@
     "sources": [
      [
       "Direct",
-      23
+      19
      ],
      [
       "google.com",
-      14
+      12
      ],
      [
       "bing.com",
@@ -181,27 +137,15 @@
     "countries": [
      [
       "be",
-      2
+      1
      ],
      [
       "br",
-      4
-     ],
-     [
-      "de",
-      1
-     ],
-     [
-      "in",
-      1
+      3
      ],
      [
       "pt",
-      19
-     ],
-     [
-      "us",
-      3
+      20
      ]
     ]
    },
@@ -345,7 +289,7 @@
      ],
      [
       "br",
-      12
+      11
      ],
      [
       "in",
@@ -361,7 +305,7 @@
      ],
      [
       "pt",
-      75
+      76
      ],
      [
       "be",
@@ -1490,15 +1434,15 @@
   },
   {
    "d": "2026-12-16",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 12.0,
    "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
    "clicks": 0.0,
    "shares": 0.0,
-   "posts": null,
+   "posts": 1.0,
    "pageViews": 0.0,
    "siteVisits": 1.0,
    "siteVisitors": 1.0,
@@ -1516,12 +1460,38 @@
    "shares": 0.0,
    "posts": 0.0,
    "pageViews": 0.0,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-18",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
    "siteVisits": null,
    "siteVisitors": null,
    "sitePageViews": null
   }
  ],
  "posts": [
+  {
+   "d": "2026-12-16",
+   "text": "Um cabo de fibra parece-se muito com outro por fora. Por dentro, pode ser completamente diferente.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538943939647778816",
+   "impressions": 12,
+   "reactions": null,
+   "comments": null,
+   "shares": null,
+   "clicks": null
+  },
   {
    "d": "2026-12-09",
    "text": "Um único cabo de fibra pode servir dezenas de casas. Quem faz essa magia é o divisor ótico.",
@@ -1674,6 +1644,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-18",
+   "title": "ITED e ITUR: o que são e porque contam numa obra de telecomunicações",
+   "url": "https://www.imperioglobal.eu/blog/ited-itur-o-que-sao.html"
+  },
   {
    "d": "2026-12-16",
    "title": "Tipos de cabo de fibra ótica: monomodo, multimodo e qual usar em cada troço",
