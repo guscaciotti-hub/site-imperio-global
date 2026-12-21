@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-18T03:55:00-03:00",
-  "lastDay": "2026-12-18",
+  "updatedAt": "2026-12-21T03:55:00-03:00",
+  "lastDay": "2026-12-21",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,33 +17,25 @@
     "pages": [
      [
       "/",
-      5
+      2
      ],
      [
       "/recrutamento.html",
-      3
+      2
      ],
      [
-      "/areas.html",
+      "/en/servicos.html",
       1
      ],
      [
-      "/blog/",
-      1
-     ],
-     [
-      "/blog/manutencao-preventiva-fibra-otica.html",
-      1
-     ],
-     [
-      "/contacto.html",
+      "/fr/",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      5
+      4
      ],
      [
       "google.com",
@@ -52,8 +44,16 @@
     ],
     "countries": [
      [
+      "be",
+      1
+     ],
+     [
+      "in",
+      1
+     ],
+     [
       "pt",
-      6
+      4
      ]
     ]
    },
@@ -65,15 +65,7 @@
      ],
      [
       "/",
-      16
-     ],
-     [
-      "/areas.html",
-      4
-     ],
-     [
-      "/blog/otdr-como-ler-relatorio.html",
-      3
+      14
      ],
      [
       "/contacto.html",
@@ -88,7 +80,15 @@
       3
      ],
      [
+      "/areas.html",
+      2
+     ],
+     [
       "/blog/",
+      2
+     ],
+     [
+      "/blog/otdr-como-ler-relatorio.html",
       2
      ],
      [
@@ -116,6 +116,14 @@
       1
      ],
      [
+      "/en/servicos.html",
+      1
+     ],
+     [
+      "/fr/",
+      1
+     ],
+     [
       "/fr/sobre.html",
       1
      ]
@@ -123,11 +131,11 @@
     "sources": [
      [
       "Direct",
-      19
+      21
      ],
      [
       "google.com",
-      12
+      11
      ],
      [
       "bing.com",
@@ -137,15 +145,19 @@
     "countries": [
      [
       "be",
-      1
+      2
      ],
      [
       "br",
-      3
+      2
+     ],
+     [
+      "in",
+      1
      ],
      [
       "pt",
-      20
+      19
      ]
     ]
    },
@@ -153,11 +165,11 @@
     "pages": [
      [
       "/recrutamento.html",
-      84
+      86
      ],
      [
       "/",
-      42
+      41
      ],
      [
       "/contacto.html",
@@ -165,15 +177,15 @@
      ],
      [
       "/areas.html",
-      11
+      10
      ],
      [
       "/servicos.html",
-      11
+      10
      ],
      [
       "/sobre.html",
-      8
+      7
      ],
      [
       "/blog/",
@@ -185,6 +197,10 @@
      ],
      [
       "/fr/",
+      4
+     ],
+     [
+      "/en/servicos.html",
       3
      ],
      [
@@ -201,10 +217,6 @@
      ],
      [
       "/en/areas.html",
-      2
-     ],
-     [
-      "/en/servicos.html",
       2
      ],
      [
@@ -259,7 +271,7 @@
     "sources": [
      [
       "Direct",
-      81
+      84
      ],
      [
       "google.com",
@@ -293,7 +305,7 @@
      ],
      [
       "in",
-      2
+      3
      ],
      [
       "mz",
@@ -305,11 +317,11 @@
      ],
      [
       "pt",
-      76
+      77
      ],
      [
       "be",
-      2
+      3
      ],
      [
       "de",
@@ -1450,9 +1462,9 @@
   },
   {
    "d": "2026-12-17",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 4.0,
    "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
@@ -1466,6 +1478,54 @@
   },
   {
    "d": "2026-12-18",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": 1.0,
+   "pageViews": 0.0,
+   "siteVisits": 2.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 2.0
+  },
+  {
+   "d": "2026-12-19",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": null,
+   "reactions": null,
+   "comments": null,
+   "clicks": null,
+   "shares": null,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-20",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": null,
+   "comments": null,
+   "clicks": null,
+   "shares": null,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 1.0
+  },
+  {
+   "d": "2026-12-21",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1483,10 +1543,20 @@
  ],
  "posts": [
   {
+   "d": "2026-12-18",
+   "text": "Para a fibra chegar a uma casa, não basta o operador ter rede na rua.",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7539668659896541184",
+   "impressions": null,
+   "reactions": null,
+   "comments": null,
+   "shares": null,
+   "clicks": null
+  },
+  {
    "d": "2026-12-16",
    "text": "Um cabo de fibra parece-se muito com outro por fora. Por dentro, pode ser completamente diferente.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7538943939647778816",
-   "impressions": 12,
+   "impressions": 14,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1496,7 +1566,7 @@
    "d": "2026-12-09",
    "text": "Um único cabo de fibra pode servir dezenas de casas. Quem faz essa magia é o divisor ótico.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7536407068484861952",
-   "impressions": 2,
+   "impressions": 4,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1644,6 +1714,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-21",
+   "title": "Técnico de telecomunicações: o que faz e como começar na fibra ótica",
+   "url": "https://www.imperioglobal.eu/blog/tecnico-telecomunicacoes-o-que-faz.html"
+  },
   {
    "d": "2026-12-18",
    "title": "ITED e ITUR: o que são e porque contam numa obra de telecomunicações",
