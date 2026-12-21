@@ -74,6 +74,10 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.imperioglobal.eu/fr/termos.html"/>
   </url>
   <url>
+    <loc>https://www.imperioglobal.eu/blog/tecnico-telecomunicacoes-o-que-faz.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.imperioglobal.eu/blog/tecnico-telecomunicacoes-o-que-faz.html"/>
+  </url>
+  <url>
     <loc>https://www.imperioglobal.eu/blog/ited-itur-o-que-sao.html</loc>
     <xhtml:link rel="alternate" hreflang="pt" href="https://www.imperioglobal.eu/blog/ited-itur-o-que-sao.html"/>
   </url>
