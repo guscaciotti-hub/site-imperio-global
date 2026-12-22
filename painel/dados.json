@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-21T03:55:00-03:00",
-  "lastDay": "2026-12-21",
+  "updatedAt": "2026-12-22T03:55:00-03:00",
+  "lastDay": "2026-12-22",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,11 +17,23 @@
     "pages": [
      [
       "/",
-      2
+      4
      ],
      [
       "/recrutamento.html",
       2
+     ],
+     [
+      "/blog/",
+      1
+     ],
+     [
+      "/blog/rede-ftth-o-que-e.html",
+      1
+     ],
+     [
+      "/blog/tecnico-telecomunicacoes-o-que-faz.html",
+      1
      ],
      [
       "/en/servicos.html",
@@ -35,11 +47,11 @@
     "sources": [
      [
       "Direct",
-      4
+      5
      ],
      [
       "google.com",
-      2
+      3
      ]
     ],
     "countries": [
@@ -53,7 +65,7 @@
      ],
      [
       "pt",
-      4
+      6
      ]
     ]
    },
@@ -61,11 +73,15 @@
     "pages": [
      [
       "/recrutamento.html",
-      20
+      19
      ],
      [
       "/",
-      14
+      16
+     ],
+     [
+      "/blog/",
+      3
      ],
      [
       "/contacto.html",
@@ -81,10 +97,6 @@
      ],
      [
       "/areas.html",
-      2
-     ],
-     [
-      "/blog/",
       2
      ],
      [
@@ -104,7 +116,15 @@
       1
      ],
      [
+      "/blog/rede-ftth-o-que-e.html",
+      1
+     ],
+     [
       "/blog/survey-projeto-redes-ftth.html",
+      1
+     ],
+     [
+      "/blog/tecnico-telecomunicacoes-o-que-faz.html",
       1
      ],
      [
@@ -135,7 +155,7 @@
      ],
      [
       "google.com",
-      11
+      12
      ],
      [
       "bing.com",
@@ -157,7 +177,7 @@
      ],
      [
       "pt",
-      19
+      20
      ]
     ]
    },
@@ -169,7 +189,7 @@
      ],
      [
       "/",
-      41
+      43
      ],
      [
       "/contacto.html",
@@ -189,7 +209,7 @@
      ],
      [
       "/blog/",
-      5
+      6
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
@@ -210,6 +230,10 @@
      [
       "/fr/servicos.html",
       3
+     ],
+     [
+      "/blog/rede-ftth-o-que-e.html",
+      2
      ],
      [
       "/en/",
@@ -233,6 +257,10 @@
      ],
      [
       "/blog/survey-projeto-redes-ftth.html",
+      1
+     ],
+     [
+      "/blog/tecnico-telecomunicacoes-o-que-faz.html",
       1
      ],
      [
@@ -260,10 +288,6 @@
       1
      ],
      [
-      "/blog/rede-ftth-o-que-e.html",
-      1
-     ],
-     [
       "/en/contacto.html",
       1
      ]
@@ -271,11 +295,11 @@
     "sources": [
      [
       "Direct",
-      84
+      85
      ],
      [
       "google.com",
-      31
+      32
      ],
      [
       "imperioglobal.eu",
@@ -317,7 +341,7 @@
      ],
      [
       "pt",
-      77
+      79
      ],
      [
       "be",
@@ -1510,8 +1534,8 @@
   },
   {
    "d": "2026-12-20",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": null,
    "reactions": null,
@@ -1526,6 +1550,22 @@
   },
   {
    "d": "2026-12-21",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
+   "siteVisits": 2.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 5.0
+  },
+  {
+   "d": "2026-12-22",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
