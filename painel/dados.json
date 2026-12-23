@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T03:55:00-03:00",
-  "lastDay": "2026-12-22",
+  "updatedAt": "2026-12-23T03:55:00-03:00",
+  "lastDay": "2026-12-23",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,22 +17,34 @@
     "pages": [
      [
       "/",
-      4
+      7
      ],
      [
       "/recrutamento.html",
-      2
+      5
      ],
      [
-      "/blog/",
-      1
+      "/fr/blog/",
+      4
      ],
      [
       "/blog/rede-ftth-o-que-e.html",
-      1
+      3
+     ],
+     [
+      "/blog/",
+      2
+     ],
+     [
+      "/sobre.html",
+      2
      ],
      [
       "/blog/tecnico-telecomunicacoes-o-que-faz.html",
+      1
+     ],
+     [
+      "/en/blog/",
       1
      ],
      [
@@ -42,16 +54,32 @@
      [
       "/fr/",
       1
+     ],
+     [
+      "/fr/areas.html",
+      1
+     ],
+     [
+      "/fr/recrutamento.html",
+      1
+     ],
+     [
+      "/servicos.html",
+      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      5
+      10
      ],
      [
       "google.com",
-      3
+      4
+     ],
+     [
+      "linkedin.com",
+      1
      ]
     ],
     "countries": [
@@ -60,39 +88,47 @@
       1
      ],
      [
+      "br",
+      3
+     ],
+     [
       "in",
       1
      ],
      [
       "pt",
-      6
+      9
      ]
     ]
    },
    "14": {
     "pages": [
      [
-      "/recrutamento.html",
-      19
-     ],
-     [
       "/",
-      16
+      18
      ],
      [
-      "/blog/",
-      3
-     ],
-     [
-      "/contacto.html",
-      3
-     ],
-     [
-      "/servicos.html",
-      3
+      "/recrutamento.html",
+      13
      ],
      [
       "/sobre.html",
+      5
+     ],
+     [
+      "/blog/",
+      4
+     ],
+     [
+      "/fr/blog/",
+      4
+     ],
+     [
+      "/servicos.html",
+      4
+     ],
+     [
+      "/blog/rede-ftth-o-que-e.html",
       3
      ],
      [
@@ -101,6 +137,10 @@
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
+      2
+     ],
+     [
+      "/contacto.html",
       2
      ],
      [
@@ -113,10 +153,6 @@
      ],
      [
       "/blog/rede-aerea-ou-subterranea.html",
-      1
-     ],
-     [
-      "/blog/rede-ftth-o-que-e.html",
       1
      ],
      [
@@ -136,11 +172,23 @@
       1
      ],
      [
+      "/en/blog/",
+      1
+     ],
+     [
       "/en/servicos.html",
       1
      ],
      [
       "/fr/",
+      1
+     ],
+     [
+      "/fr/areas.html",
+      1
+     ],
+     [
+      "/fr/recrutamento.html",
       1
      ],
      [
@@ -151,15 +199,19 @@
     "sources": [
      [
       "Direct",
-      21
+      18
      ],
      [
       "google.com",
-      12
+      13
      ],
      [
       "bing.com",
-      2
+      1
+     ],
+     [
+      "linkedin.com",
+      1
      ]
     ],
     "countries": [
@@ -169,7 +221,7 @@
      ],
      [
       "br",
-      2
+      5
      ],
      [
       "in",
@@ -185,38 +237,50 @@
     "pages": [
      [
       "/recrutamento.html",
-      86
+      87
      ],
      [
       "/",
-      43
+      46
      ],
      [
       "/contacto.html",
       13
      ],
      [
-      "/areas.html",
-      10
+      "/servicos.html",
+      11
      ],
      [
-      "/servicos.html",
-      10
+      "/areas.html",
+      9
      ],
      [
       "/sobre.html",
-      7
+      9
      ],
      [
       "/blog/",
-      6
+      7
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
       5
      ],
      [
+      "/blog/rede-ftth-o-que-e.html",
+      4
+     ],
+     [
       "/fr/",
+      4
+     ],
+     [
+      "/fr/blog/",
+      4
+     ],
+     [
+      "/fr/recrutamento.html",
       4
      ],
      [
@@ -224,16 +288,8 @@
       3
      ],
      [
-      "/fr/recrutamento.html",
-      3
-     ],
-     [
       "/fr/servicos.html",
       3
-     ],
-     [
-      "/blog/rede-ftth-o-que-e.html",
-      2
      ],
      [
       "/en/",
@@ -241,6 +297,10 @@
      ],
      [
       "/en/areas.html",
+      2
+     ],
+     [
+      "/fr/areas.html",
       2
      ],
      [
@@ -264,15 +324,15 @@
       1
      ],
      [
+      "/en/blog/",
+      1
+     ],
+     [
       "/en/sobre.html",
       1
      ],
      [
       "/en/termos.html",
-      1
-     ],
-     [
-      "/fr/areas.html",
       1
      ],
      [
@@ -295,11 +355,11 @@
     "sources": [
      [
       "Direct",
-      85
+      88
      ],
      [
       "google.com",
-      32
+      33
      ],
      [
       "imperioglobal.eu",
@@ -308,6 +368,10 @@
      [
       "bing.com",
       5
+     ],
+     [
+      "linkedin.com",
+      1
      ],
      [
       "codesandbox.io",
@@ -325,7 +389,7 @@
      ],
      [
       "br",
-      11
+      13
      ],
      [
       "in",
@@ -341,7 +405,7 @@
      ],
      [
       "pt",
-      79
+      81
      ],
      [
       "be",
@@ -1550,15 +1614,15 @@
   },
   {
    "d": "2026-12-21",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
-   "interactions": 0.0,
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": 1.0,
+   "interactions": 1.0,
    "reactions": 0.0,
    "comments": 0.0,
    "clicks": 0.0,
    "shares": 0.0,
-   "posts": null,
+   "posts": 1.0,
    "pageViews": 0.0,
    "siteVisits": 2.0,
    "siteVisitors": 2.0,
@@ -1576,6 +1640,22 @@
    "shares": 0.0,
    "posts": null,
    "pageViews": 0.0,
+   "siteVisits": 8.0,
+   "siteVisitors": 7.0,
+   "sitePageViews": 20.0
+  },
+  {
+   "d": "2026-12-23",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": 0.0,
    "siteVisits": null,
    "siteVisitors": null,
    "sitePageViews": null
@@ -1583,10 +1663,20 @@
  ],
  "posts": [
   {
+   "d": "2026-12-21",
+   "text": "Quem leva a fibra até à sua casa?",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7540755841532977152",
+   "impressions": 5,
+   "reactions": null,
+   "comments": null,
+   "shares": null,
+   "clicks": 1
+  },
+  {
    "d": "2026-12-18",
    "text": "Para a fibra chegar a uma casa, não basta o operador ter rede na rua.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7539668659896541184",
-   "impressions": null,
+   "impressions": 1,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1596,7 +1686,7 @@
    "d": "2026-12-16",
    "text": "Um cabo de fibra parece-se muito com outro por fora. Por dentro, pode ser completamente diferente.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7538943939647778816",
-   "impressions": 14,
+   "impressions": 15,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1606,7 +1696,7 @@
    "d": "2026-12-09",
    "text": "Um único cabo de fibra pode servir dezenas de casas. Quem faz essa magia é o divisor ótico.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7536407068484861952",
-   "impressions": 4,
+   "impressions": 5,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1616,7 +1706,7 @@
    "d": "2026-12-07",
    "text": "Uma ligação de fibra funciona ou não por causa de uma conta: o orçamento de perdas.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7535682364853600256",
-   "impressions": 2,
+   "impressions": 3,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1626,7 +1716,7 @@
    "d": "2026-12-05",
    "text": "Rede aérea ou subterrânea? A resposta certa depende do terreno — não do hábito.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7534957500186427392",
-   "impressions": 2,
+   "impressions": 4,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1754,6 +1844,11 @@
   }
  ],
  "blog": [
+  {
+   "d": "2026-12-23",
+   "title": "Telas finais e as-built: a documentação que fecha uma obra de fibra",
+   "url": "https://www.imperioglobal.eu/blog/telas-finais-as-built-rede-fibra.html"
+  },
   {
    "d": "2026-12-21",
    "title": "Técnico de telecomunicações: o que faz e como começar na fibra ótica",
