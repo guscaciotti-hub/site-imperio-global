@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-24T03:55:00-03:00",
-  "lastDay": "2026-12-24",
+  "updatedAt": "2026-12-25T03:55:00-03:00",
+  "lastDay": "2026-12-25",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -24,11 +24,11 @@
       7
      ],
      [
-      "/recrutamento.html",
-      5
+      "/fr/blog/",
+      4
      ],
      [
-      "/fr/blog/",
+      "/recrutamento.html",
       4
      ],
      [
@@ -60,10 +60,6 @@
       1
      ],
      [
-      "/en/servicos.html",
-      1
-     ],
-     [
       "/fr/areas.html",
       1
      ],
@@ -79,7 +75,7 @@
     "sources": [
      [
       "Direct",
-      12
+      10
      ],
      [
       "google.com",
@@ -100,16 +96,12 @@
       3
      ],
      [
-      "in",
-      1
-     ],
-     [
       "nl",
       1
      ],
      [
       "pt",
-      9
+      8
      ]
     ]
    },
@@ -117,15 +109,15 @@
     "pages": [
      [
       "/",
-      19
-     ],
-     [
-      "/recrutamento.html",
-      11
+      18
      ],
      [
       "/blog/",
-      9
+      8
+     ],
+     [
+      "/recrutamento.html",
+      8
      ],
      [
       "/fr/blog/",
@@ -134,18 +126,6 @@
      [
       "/blog/rede-ftth-o-que-e.html",
       3
-     ],
-     [
-      "/servicos.html",
-      3
-     ],
-     [
-      "/sobre.html",
-      3
-     ],
-     [
-      "/areas.html",
-      2
      ],
      [
       "/blog/tecnico-telecomunicacoes-o-que-faz.html",
@@ -164,19 +144,15 @@
       2
      ],
      [
-      "/fr/servicos.html",
+      "/sobre.html",
       2
      ],
      [
+      "/areas.html",
+      1
+     ],
+     [
       "/blog/manutencao-preventiva-fibra-otica.html",
-      1
-     ],
-     [
-      "/blog/rede-aerea-ou-subterranea.html",
-      1
-     ],
-     [
-      "/blog/survey-projeto-redes-ftth.html",
       1
      ],
      [
@@ -196,18 +172,18 @@
       1
      ],
      [
-      "/fr/sobre.html",
+      "/servicos.html",
       1
      ]
     ],
     "sources": [
      [
       "Direct",
-      20
+      17
      ],
      [
       "google.com",
-      12
+      11
      ],
      [
       "linkedin.com",
@@ -233,7 +209,7 @@
      ],
      [
       "pt",
-      17
+      15
      ]
     ]
    },
@@ -241,31 +217,31 @@
     "pages": [
      [
       "/recrutamento.html",
-      87
+      83
      ],
      [
       "/",
-      50
-     ],
-     [
-      "/contacto.html",
-      14
+      44
      ],
      [
       "/blog/",
-      12
+      9
+     ],
+     [
+      "/contacto.html",
+      9
      ],
      [
       "/servicos.html",
-      11
-     ],
-     [
-      "/areas.html",
-      9
+      8
      ],
      [
       "/sobre.html",
-      9
+      8
+     ],
+     [
+      "/areas.html",
+      6
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
@@ -288,10 +264,6 @@
       4
      ],
      [
-      "/en/servicos.html",
-      3
-     ],
-     [
       "/fr/servicos.html",
       3
      ],
@@ -304,11 +276,11 @@
       2
      ],
      [
-      "/en/",
+      "/en/areas.html",
       2
      ],
      [
-      "/en/areas.html",
+      "/en/servicos.html",
       2
      ],
      [
@@ -332,6 +304,10 @@
       1
      ],
      [
+      "/en/",
+      1
+     ],
+     [
       "/en/blog/",
       1
      ],
@@ -350,54 +326,30 @@
      [
       "/fr/sobre.html",
       1
-     ],
-     [
-      "/en/contacto.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      89
+      86
      ],
      [
       "google.com",
-      36
-     ],
-     [
-      "imperioglobal.eu",
-      20
+      35
      ],
      [
       "bing.com",
-      5
+      3
      ],
      [
       "linkedin.com",
-      1
-     ],
-     [
-      "codesandbox.io",
-      1
-     ],
-     [
-      "duckduckgo.com",
       1
      ]
     ],
     "countries": [
      [
-      "ao",
-      1
-     ],
-     [
       "br",
-      12
-     ],
-     [
-      "in",
-      3
+      11
      ],
      [
       "mz",
@@ -405,7 +357,7 @@
      ],
      [
       "pt",
-      81
+      76
      ],
      [
       "be",
@@ -418,6 +370,10 @@
      [
       "fr",
       1
+     ],
+     [
+      "in",
+      2
      ],
      [
       "nl",
@@ -1650,8 +1606,8 @@
   },
   {
    "d": "2026-12-23",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": null,
    "reactions": 0.0,
@@ -1666,6 +1622,22 @@
   },
   {
    "d": "2026-12-24",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": null,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 0.0,
+   "siteVisitors": 0.0,
+   "sitePageViews": 0.0
+  },
+  {
+   "d": "2026-12-25",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
