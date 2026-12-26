@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-25T03:55:00-03:00",
-  "lastDay": "2026-12-25",
+  "updatedAt": "2026-12-26T03:55:00-03:00",
+  "lastDay": "2026-12-26",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,7 +17,7 @@
     "pages": [
      [
       "/",
-      13
+      15
      ],
      [
       "/blog/",
@@ -36,6 +36,10 @@
       3
      ],
      [
+      "/sobre.html",
+      3
+     ],
+     [
       "/blog/tecnico-telecomunicacoes-o-que-faz.html",
       2
      ],
@@ -44,11 +48,7 @@
       2
      ],
      [
-      "/fr/",
-      2
-     ],
-     [
-      "/sobre.html",
+      "/servicos.html",
       2
      ],
      [
@@ -60,15 +60,15 @@
       1
      ],
      [
+      "/fr/",
+      1
+     ],
+     [
       "/fr/areas.html",
       1
      ],
      [
       "/fr/recrutamento.html",
-      1
-     ],
-     [
-      "/servicos.html",
       1
      ]
     ],
@@ -89,7 +89,7 @@
     "countries": [
      [
       "be",
-      2
+      1
      ],
      [
       "br",
@@ -101,7 +101,7 @@
      ],
      [
       "pt",
-      8
+      9
      ]
     ]
    },
@@ -109,7 +109,7 @@
     "pages": [
      [
       "/",
-      18
+      20
      ],
      [
       "/blog/",
@@ -117,7 +117,7 @@
      ],
      [
       "/recrutamento.html",
-      8
+      7
      ],
      [
       "/fr/blog/",
@@ -125,6 +125,10 @@
      ],
      [
       "/blog/rede-ftth-o-que-e.html",
+      3
+     ],
+     [
+      "/sobre.html",
       3
      ],
      [
@@ -144,7 +148,7 @@
       2
      ],
      [
-      "/sobre.html",
+      "/servicos.html",
       2
      ],
      [
@@ -170,20 +174,16 @@
      [
       "/fr/recrutamento.html",
       1
-     ],
-     [
-      "/servicos.html",
-      1
      ]
     ],
     "sources": [
      [
       "Direct",
-      17
+      16
      ],
      [
       "google.com",
-      11
+      12
      ],
      [
       "linkedin.com",
@@ -217,23 +217,19 @@
     "pages": [
      [
       "/recrutamento.html",
-      83
+      50
      ],
      [
       "/",
-      44
+      43
      ],
      [
       "/blog/",
       9
      ],
      [
-      "/contacto.html",
-      9
-     ],
-     [
       "/servicos.html",
-      8
+      9
      ],
      [
       "/sobre.html",
@@ -241,6 +237,10 @@
      ],
      [
       "/areas.html",
+      6
+     ],
+     [
+      "/contacto.html",
       6
      ],
      [
@@ -331,11 +331,11 @@
     "sources": [
      [
       "Direct",
-      86
+      57
      ],
      [
       "google.com",
-      35
+      32
      ],
      [
       "bing.com",
@@ -352,12 +352,8 @@
       11
      ],
      [
-      "mz",
-      1
-     ],
-     [
       "pt",
-      76
+      51
      ],
      [
       "be",
@@ -1622,8 +1618,8 @@
   },
   {
    "d": "2026-12-24",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": null,
    "reactions": 0.0,
@@ -1638,6 +1634,22 @@
   },
   {
    "d": "2026-12-25",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": null,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 4.0
+  },
+  {
+   "d": "2026-12-26",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
