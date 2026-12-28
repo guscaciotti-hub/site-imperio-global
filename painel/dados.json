@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-26T03:55:00-03:00",
-  "lastDay": "2026-12-26",
+  "updatedAt": "2026-12-28T03:55:00-03:00",
+  "lastDay": "2026-12-28",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,11 +17,15 @@
     "pages": [
      [
       "/",
-      15
+      14
      ],
      [
       "/blog/",
-      7
+      6
+     ],
+     [
+      "/sobre.html",
+      6
      ],
      [
       "/fr/blog/",
@@ -33,14 +37,6 @@
      ],
      [
       "/blog/rede-ftth-o-que-e.html",
-      3
-     ],
-     [
-      "/sobre.html",
-      3
-     ],
-     [
-      "/blog/tecnico-telecomunicacoes-o-que-faz.html",
       2
      ],
      [
@@ -48,11 +44,15 @@
       2
      ],
      [
+      "/contacto.html",
+      2
+     ],
+     [
       "/servicos.html",
       2
      ],
      [
-      "/contacto.html",
+      "/blog/tecnico-telecomunicacoes-o-que-faz.html",
       1
      ],
      [
@@ -74,12 +74,16 @@
     ],
     "sources": [
      [
-      "Direct",
-      10
-     ],
-     [
       "google.com",
       9
+     ],
+     [
+      "Direct",
+      8
+     ],
+     [
+      "bing.com",
+      2
      ],
      [
       "linkedin.com",
@@ -89,7 +93,7 @@
     "countries": [
      [
       "be",
-      1
+      2
      ],
      [
       "br",
@@ -101,7 +105,7 @@
      ],
      [
       "pt",
-      9
+      7
      ]
     ]
    },
@@ -109,15 +113,19 @@
     "pages": [
      [
       "/",
-      20
+      18
      ],
      [
       "/blog/",
-      8
+      7
      ],
      [
       "/recrutamento.html",
-      7
+      6
+     ],
+     [
+      "/sobre.html",
+      6
      ],
      [
       "/fr/blog/",
@@ -125,10 +133,6 @@
      ],
      [
       "/blog/rede-ftth-o-que-e.html",
-      3
-     ],
-     [
-      "/sobre.html",
       3
      ],
      [
@@ -150,14 +154,6 @@
      [
       "/servicos.html",
       2
-     ],
-     [
-      "/areas.html",
-      1
-     ],
-     [
-      "/blog/manutencao-preventiva-fibra-otica.html",
-      1
      ],
      [
       "/en/blog/",
@@ -179,11 +175,15 @@
     "sources": [
      [
       "Direct",
-      16
+      13
      ],
      [
       "google.com",
       12
+     ],
+     [
+      "bing.com",
+      2
      ],
      [
       "linkedin.com",
@@ -193,7 +193,7 @@
     "countries": [
      [
       "be",
-      2
+      3
      ],
      [
       "br",
@@ -209,19 +209,23 @@
      ],
      [
       "pt",
-      15
+      13
      ]
     ]
    },
    "30": {
     "pages": [
      [
-      "/recrutamento.html",
-      50
+      "/",
+      41
      ],
      [
-      "/",
-      43
+      "/recrutamento.html",
+      40
+     ],
+     [
+      "/sobre.html",
+      11
      ],
      [
       "/blog/",
@@ -232,19 +236,15 @@
       9
      ],
      [
-      "/sobre.html",
-      8
-     ],
-     [
       "/areas.html",
       6
      ],
      [
-      "/contacto.html",
-      6
+      "/blog/otdr-como-ler-relatorio.html",
+      5
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
+      "/contacto.html",
       5
      ],
      [
@@ -331,7 +331,7 @@
     "sources": [
      [
       "Direct",
-      57
+      48
      ],
      [
       "google.com",
@@ -339,7 +339,7 @@
      ],
      [
       "bing.com",
-      3
+      5
      ],
      [
       "linkedin.com",
@@ -349,15 +349,15 @@
     "countries": [
      [
       "br",
-      11
+      10
      ],
      [
       "pt",
-      51
+      44
      ],
      [
       "be",
-      4
+      5
      ],
      [
       "de",
@@ -1634,8 +1634,8 @@
   },
   {
    "d": "2026-12-25",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 3.0,
+   "newFollowers": 0.0,
    "impressions": null,
    "interactions": null,
    "reactions": 0.0,
@@ -1650,6 +1650,38 @@
   },
   {
    "d": "2026-12-26",
+   "followers": 3.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": null,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": null,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 2.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 6.0
+  },
+  {
+   "d": "2026-12-27",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": null,
+   "comments": null,
+   "clicks": null,
+   "shares": null,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 0.0,
+   "siteVisitors": 0.0,
+   "sitePageViews": 0.0
+  },
+  {
+   "d": "2026-12-28",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
