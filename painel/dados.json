@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-28T03:55:00-03:00",
-  "lastDay": "2026-12-28",
+  "updatedAt": "2026-12-29T03:55:00-03:00",
+  "lastDay": "2026-12-29",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,38 +17,26 @@
     "pages": [
      [
       "/",
-      14
+      10
      ],
      [
       "/blog/",
-      6
+      5
      ],
      [
       "/sobre.html",
-      6
-     ],
-     [
-      "/fr/blog/",
       4
-     ],
-     [
-      "/recrutamento.html",
-      4
-     ],
-     [
-      "/blog/rede-ftth-o-que-e.html",
-      2
-     ],
-     [
-      "/blog/telas-finais-as-built-rede-fibra.html",
-      2
      ],
      [
       "/contacto.html",
-      2
+      3
      ],
      [
-      "/servicos.html",
+      "/recrutamento.html",
+      3
+     ],
+     [
+      "/blog/telas-finais-as-built-rede-fibra.html",
       2
      ],
      [
@@ -56,7 +44,23 @@
       1
      ],
      [
+      "/en/",
+      1
+     ],
+     [
       "/en/blog/",
+      1
+     ],
+     [
+      "/en/recrutamento.html",
+      1
+     ],
+     [
+      "/en/servicos.html",
+      1
+     ],
+     [
+      "/en/sobre.html",
       1
      ],
      [
@@ -64,40 +68,36 @@
       1
      ],
      [
-      "/fr/areas.html",
-      1
-     ],
-     [
-      "/fr/recrutamento.html",
+      "/servicos.html",
       1
      ]
     ],
     "sources": [
      [
       "google.com",
-      9
+      10
      ],
      [
       "Direct",
-      8
+      3
      ],
      [
       "bing.com",
       2
-     ],
-     [
-      "linkedin.com",
-      1
      ]
     ],
     "countries": [
      [
       "be",
-      2
+      3
      ],
      [
       "br",
-      3
+      1
+     ],
+     [
+      "mz",
+      1
      ],
      [
       "nl",
@@ -105,7 +105,7 @@
      ],
      [
       "pt",
-      7
+      3
      ]
     ]
    },
@@ -116,12 +116,12 @@
       18
      ],
      [
-      "/blog/",
-      7
+      "/recrutamento.html",
+      8
      ],
      [
-      "/recrutamento.html",
-      6
+      "/blog/",
+      7
      ],
      [
       "/sobre.html",
@@ -136,6 +136,10 @@
       3
      ],
      [
+      "/contacto.html",
+      3
+     ],
+     [
       "/blog/tecnico-telecomunicacoes-o-que-faz.html",
       2
      ],
@@ -144,7 +148,11 @@
       2
      ],
      [
-      "/contacto.html",
+      "/en/blog/",
+      2
+     ],
+     [
+      "/en/servicos.html",
       2
      ],
      [
@@ -156,11 +164,15 @@
       2
      ],
      [
-      "/en/blog/",
+      "/en/",
       1
      ],
      [
-      "/en/servicos.html",
+      "/en/recrutamento.html",
+      1
+     ],
+     [
+      "/en/sobre.html",
       1
      ],
      [
@@ -174,12 +186,12 @@
     ],
     "sources": [
      [
-      "Direct",
-      13
+      "google.com",
+      15
      ],
      [
-      "google.com",
-      12
+      "Direct",
+      13
      ],
      [
       "bing.com",
@@ -193,14 +205,18 @@
     "countries": [
      [
       "be",
-      3
+      4
      ],
      [
       "br",
-      3
+      4
      ],
      [
       "in",
+      1
+     ],
+     [
+      "mz",
       1
      ],
      [
@@ -221,7 +237,7 @@
      ],
      [
       "/recrutamento.html",
-      40
+      39
      ],
      [
       "/sobre.html",
@@ -240,20 +256,16 @@
       6
      ],
      [
-      "/blog/otdr-como-ler-relatorio.html",
-      5
+      "/contacto.html",
+      6
      ],
      [
-      "/contacto.html",
+      "/blog/otdr-como-ler-relatorio.html",
       5
      ],
      [
       "/fr/",
       5
-     ],
-     [
-      "/blog/rede-ftth-o-que-e.html",
-      4
      ],
      [
       "/fr/blog/",
@@ -262,6 +274,14 @@
      [
       "/fr/recrutamento.html",
       4
+     ],
+     [
+      "/blog/rede-ftth-o-que-e.html",
+      3
+     ],
+     [
+      "/en/servicos.html",
+      3
      ],
      [
       "/fr/servicos.html",
@@ -276,11 +296,19 @@
       2
      ],
      [
+      "/en/",
+      2
+     ],
+     [
       "/en/areas.html",
       2
      ],
      [
-      "/en/servicos.html",
+      "/en/blog/",
+      2
+     ],
+     [
+      "/en/sobre.html",
       2
      ],
      [
@@ -304,15 +332,7 @@
       1
      ],
      [
-      "/en/",
-      1
-     ],
-     [
-      "/en/blog/",
-      1
-     ],
-     [
-      "/en/sobre.html",
+      "/en/recrutamento.html",
       1
      ],
      [
@@ -331,11 +351,11 @@
     "sources": [
      [
       "Direct",
-      48
+      45
      ],
      [
       "google.com",
-      32
+      34
      ],
      [
       "bing.com",
@@ -348,16 +368,16 @@
     ],
     "countries": [
      [
-      "br",
-      10
-     ],
-     [
       "pt",
-      44
+      43
      ],
      [
       "be",
-      5
+      6
+     ],
+     [
+      "br",
+      10
      ],
      [
       "de",
@@ -370,6 +390,10 @@
      [
       "in",
       2
+     ],
+     [
+      "mz",
+      1
      ],
      [
       "nl",
@@ -1666,8 +1690,8 @@
   },
   {
    "d": "2026-12-27",
-   "followers": null,
-   "newFollowers": null,
+   "followers": 4.0,
+   "newFollowers": 1.0,
    "impressions": null,
    "interactions": null,
    "reactions": null,
@@ -1692,6 +1716,22 @@
    "shares": 0.0,
    "posts": null,
    "pageViews": null,
+   "siteVisits": 4.0,
+   "siteVisitors": 3.0,
+   "sitePageViews": 8.0
+  },
+  {
+   "d": "2026-12-29",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": null,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": null,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": null,
    "siteVisits": null,
    "siteVisitors": null,
    "sitePageViews": null
@@ -1702,7 +1742,7 @@
    "d": "2026-12-23",
    "text": "A rede está construída, medida e a funcionar. A obra ainda não está fechada.",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7541480609811079168",
-   "impressions": null,
+   "impressions": 1,
    "reactions": null,
    "comments": null,
    "shares": null,
@@ -1712,7 +1752,7 @@
    "d": "2026-12-21",
    "text": "Quem leva a fibra até à sua casa?",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7540755841532977152",
-   "impressions": 6,
+   "impressions": 7,
    "reactions": null,
    "comments": null,
    "shares": null,
