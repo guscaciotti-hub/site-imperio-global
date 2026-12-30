@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-29T03:55:00-03:00",
-  "lastDay": "2026-12-29",
+  "updatedAt": "2026-12-30T03:55:00-03:00",
+  "lastDay": "2026-12-30",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,32 +16,20 @@
    "7": {
     "pages": [
      [
-      "/",
-      10
-     ],
-     [
-      "/blog/",
+      "/sobre.html",
       5
      ],
      [
-      "/sobre.html",
+      "/recrutamento.html",
       4
+     ],
+     [
+      "/",
+      3
      ],
      [
       "/contacto.html",
       3
-     ],
-     [
-      "/recrutamento.html",
-      3
-     ],
-     [
-      "/blog/telas-finais-as-built-rede-fibra.html",
-      2
-     ],
-     [
-      "/blog/tecnico-telecomunicacoes-o-que-faz.html",
-      1
      ],
      [
       "/en/",
@@ -64,10 +52,6 @@
       1
      ],
      [
-      "/fr/",
-      1
-     ],
-     [
       "/servicos.html",
       1
      ]
@@ -75,11 +59,7 @@
     "sources": [
      [
       "google.com",
-      10
-     ],
-     [
-      "Direct",
-      3
+      6
      ],
      [
       "bing.com",
@@ -89,7 +69,7 @@
     "countries": [
      [
       "be",
-      3
+      2
      ],
      [
       "br",
@@ -100,12 +80,8 @@
       1
      ],
      [
-      "nl",
-      1
-     ],
-     [
       "pt",
-      3
+      4
      ]
     ]
    },
@@ -113,11 +89,11 @@
     "pages": [
      [
       "/",
-      18
+      17
      ],
      [
       "/recrutamento.html",
-      8
+      9
      ],
      [
       "/blog/",
@@ -125,7 +101,11 @@
      ],
      [
       "/sobre.html",
-      6
+      7
+     ],
+     [
+      "/contacto.html",
+      4
      ],
      [
       "/fr/blog/",
@@ -133,10 +113,6 @@
      ],
      [
       "/blog/rede-ftth-o-que-e.html",
-      3
-     ],
-     [
-      "/contacto.html",
       3
      ],
      [
@@ -225,7 +201,7 @@
      ],
      [
       "pt",
-      13
+      14
      ]
     ]
    },
@@ -233,11 +209,11 @@
     "pages": [
      [
       "/",
-      41
+      37
      ],
      [
       "/recrutamento.html",
-      39
+      35
      ],
      [
       "/sobre.html",
@@ -248,16 +224,16 @@
       9
      ],
      [
+      "/contacto.html",
+      7
+     ],
+     [
       "/servicos.html",
-      9
+      6
      ],
      [
       "/areas.html",
-      6
-     ],
-     [
-      "/contacto.html",
-      6
+      5
      ],
      [
       "/blog/otdr-como-ler-relatorio.html",
@@ -351,7 +327,7 @@
     "sources": [
      [
       "Direct",
-      45
+      40
      ],
      [
       "google.com",
@@ -367,10 +343,6 @@
      ]
     ],
     "countries": [
-     [
-      "pt",
-      43
-     ],
      [
       "be",
       6
@@ -398,6 +370,10 @@
      [
       "nl",
       1
+     ],
+     [
+      "pt",
+      39
      ],
      [
       "us",
@@ -1706,16 +1682,16 @@
   },
   {
    "d": "2026-12-28",
-   "followers": null,
-   "newFollowers": null,
-   "impressions": null,
+   "followers": 4.0,
+   "newFollowers": 0.0,
+   "impressions": 2.0,
    "interactions": null,
    "reactions": 0.0,
    "comments": 0.0,
    "clicks": null,
    "shares": 0.0,
    "posts": null,
-   "pageViews": null,
+   "pageViews": 5.0,
    "siteVisits": 4.0,
    "siteVisitors": 3.0,
    "sitePageViews": 8.0
@@ -1726,6 +1702,22 @@
    "newFollowers": null,
    "impressions": null,
    "interactions": null,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": null,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 2.0,
+   "siteVisitors": 2.0,
+   "sitePageViews": 3.0
+  },
+  {
+   "d": "2026-12-30",
+   "followers": null,
+   "newFollowers": null,
+   "impressions": null,
+   "interactions": 0.0,
    "reactions": 0.0,
    "comments": 0.0,
    "clicks": null,
