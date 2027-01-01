@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-31T03:55:00-03:00",
-  "lastDay": "2026-12-31",
+  "updatedAt": "2027-01-01T03:55:00-03:00",
+  "lastDay": "2027-01-01",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -16,20 +16,20 @@
    "7": {
     "pages": [
      [
-      "/sobre.html",
-      5
-     ],
-     [
       "/recrutamento.html",
       4
      ],
      [
-      "/",
-      3
+      "/sobre.html",
+      4
      ],
      [
       "/contacto.html",
       3
+     ],
+     [
+      "/",
+      1
      ],
      [
       "/blog/ited-itur-o-que-sao.html",
@@ -54,16 +54,12 @@
      [
       "/en/sobre.html",
       1
-     ],
-     [
-      "/servicos.html",
-      1
      ]
     ],
     "sources": [
      [
       "google.com",
-      7
+      6
      ],
      [
       "bing.com",
@@ -85,7 +81,7 @@
      ],
      [
       "pt",
-      5
+      4
      ]
     ]
    },
@@ -97,7 +93,7 @@
      ],
      [
       "/recrutamento.html",
-      9
+      8
      ],
      [
       "/blog/",
@@ -132,10 +128,6 @@
       2
      ],
      [
-      "/en/servicos.html",
-      2
-     ],
-     [
       "/fr/",
       2
      ],
@@ -153,6 +145,10 @@
      ],
      [
       "/en/recrutamento.html",
+      1
+     ],
+     [
+      "/en/servicos.html",
       1
      ],
      [
@@ -175,7 +171,7 @@
      ],
      [
       "Direct",
-      12
+      10
      ],
      [
       "bing.com",
@@ -196,10 +192,6 @@
       4
      ],
      [
-      "in",
-      1
-     ],
-     [
       "mz",
       1
      ],
@@ -209,7 +201,7 @@
      ],
      [
       "pt",
-      14
+      13
      ]
     ]
    },
@@ -225,7 +217,7 @@
      ],
      [
       "/sobre.html",
-      11
+      10
      ],
      [
       "/blog/",
@@ -240,10 +232,6 @@
       6
      ],
      [
-      "/fr/",
-      5
-     ],
-     [
       "/areas.html",
       4
      ],
@@ -256,15 +244,19 @@
       4
      ],
      [
-      "/fr/recrutamento.html",
-      4
-     ],
-     [
       "/blog/rede-ftth-o-que-e.html",
       3
      ],
      [
       "/en/servicos.html",
+      3
+     ],
+     [
+      "/fr/",
+      3
+     ],
+     [
+      "/fr/recrutamento.html",
       3
      ],
      [
@@ -296,10 +288,6 @@
       2
      ],
      [
-      "/fr/areas.html",
-      2
-     ],
-     [
       "/blog/ited-itur-o-que-sao.html",
       1
      ],
@@ -324,7 +312,7 @@
       1
      ],
      [
-      "/fr/contacto.html",
+      "/fr/areas.html",
       1
      ],
      [
@@ -339,7 +327,7 @@
      ],
      [
       "google.com",
-      33
+      31
      ],
      [
       "bing.com",
@@ -364,10 +352,6 @@
       1
      ],
      [
-      "fr",
-      1
-     ],
-     [
       "in",
       2
      ],
@@ -381,7 +365,7 @@
      ],
      [
       "pt",
-      37
+      36
      ],
      [
       "us",
@@ -1738,6 +1722,22 @@
   },
   {
    "d": "2026-12-31",
+   "followers": 4.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": null,
+   "pageViews": null,
+   "siteVisits": 0.0,
+   "siteVisitors": 0.0,
+   "sitePageViews": 0.0
+  },
+  {
+   "d": "2027-01-01",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
@@ -1746,7 +1746,7 @@
    "comments": 0.0,
    "clicks": 0.0,
    "shares": 0.0,
-   "posts": null,
+   "posts": 0.0,
    "pageViews": null,
    "siteVisits": null,
    "siteVisitors": null,
