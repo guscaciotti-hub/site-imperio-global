@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2027-01-01T03:55:00-03:00",
-  "lastDay": "2027-01-01",
+  "updatedAt": "2027-01-02T03:55:00-03:00",
+  "lastDay": "2027-01-02",
   "linkedinSince": "2026-10-08",
   "siteSince": "2026-11-18",
   "source": "Metricool"
@@ -17,19 +17,11 @@
     "pages": [
      [
       "/recrutamento.html",
-      4
-     ],
-     [
-      "/sobre.html",
-      4
+      10
      ],
      [
       "/contacto.html",
-      3
-     ],
-     [
-      "/",
-      1
+      2
      ],
      [
       "/blog/ited-itur-o-que-sao.html",
@@ -54,22 +46,22 @@
      [
       "/en/sobre.html",
       1
+     ],
+     [
+      "/sobre.html",
+      1
      ]
     ],
     "sources": [
      [
       "google.com",
-      6
-     ],
-     [
-      "bing.com",
-      2
+      5
      ]
     ],
     "countries": [
      [
       "be",
-      2
+      1
      ],
      [
       "br",
@@ -81,7 +73,11 @@
      ],
      [
       "pt",
-      4
+      3
+     ],
+     [
+      "ma",
+      1
      ]
     ]
    },
@@ -93,7 +89,7 @@
      ],
      [
       "/recrutamento.html",
-      8
+      15
      ],
      [
       "/blog/",
@@ -128,10 +124,6 @@
       2
      ],
      [
-      "/fr/",
-      2
-     ],
-     [
       "/servicos.html",
       2
      ],
@@ -156,6 +148,10 @@
       1
      ],
      [
+      "/fr/",
+      1
+     ],
+     [
       "/fr/areas.html",
       1
      ],
@@ -167,7 +163,7 @@
     "sources": [
      [
       "google.com",
-      16
+      15
      ],
      [
       "Direct",
@@ -185,7 +181,7 @@
     "countries": [
      [
       "be",
-      4
+      3
      ],
      [
       "br",
@@ -202,18 +198,22 @@
      [
       "pt",
       13
+     ],
+     [
+      "ma",
+      1
      ]
     ]
    },
    "30": {
     "pages": [
      [
-      "/",
-      34
+      "/recrutamento.html",
+      36
      ],
      [
-      "/recrutamento.html",
-      31
+      "/",
+      33
      ],
      [
       "/sobre.html",
@@ -229,7 +229,7 @@
      ],
      [
       "/servicos.html",
-      6
+      5
      ],
      [
       "/areas.html",
@@ -323,11 +323,11 @@
     "sources": [
      [
       "Direct",
-      38
+      36
      ],
      [
       "google.com",
-      31
+      30
      ],
      [
       "bing.com",
@@ -365,11 +365,15 @@
      ],
      [
       "pt",
-      36
+      34
      ],
      [
       "us",
       3
+     ],
+     [
+      "ma",
+      1
      ]
     ]
    }
@@ -1738,6 +1742,22 @@
   },
   {
    "d": "2027-01-01",
+   "followers": 4.0,
+   "newFollowers": 0.0,
+   "impressions": null,
+   "interactions": 0.0,
+   "reactions": 0.0,
+   "comments": 0.0,
+   "clicks": 0.0,
+   "shares": 0.0,
+   "posts": 0.0,
+   "pageViews": null,
+   "siteVisits": 1.0,
+   "siteVisitors": 1.0,
+   "sitePageViews": 7.0
+  },
+  {
+   "d": "2027-01-02",
    "followers": null,
    "newFollowers": null,
    "impressions": null,
